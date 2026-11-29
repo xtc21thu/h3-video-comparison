@@ -1,3 +1,9 @@
+@font-face {
+  font-family: "Noto Sans SC Site";
+  src: url("./fonts/noto-sans-sc-site.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
 :root {
   color-scheme: light;
   --paper: #f2f6f8;
@@ -8,8 +14,8 @@
   --accent: #195878;
   --selection: #e1eff6;
   --play: #ffdd87;
-  --body-font: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-  --mono: "IBM Plex Mono", "Menlo", "Consolas", monospace;
+  --body-font: "PingFang SC", "Microsoft YaHei", "Noto Sans SC Site", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", "Menlo", "Consolas", "Noto Sans SC Site", monospace;
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.55 var(--body-font); }
