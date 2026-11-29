@@ -456,6 +456,10 @@
       "id": "case-15",
       "title": "街头摄影师瞬间",
       "videos": {
+        "base50": {
+          "src": "media/case-15/base50.mp4",
+          "poster": "media/case-15/base50.jpg"
+        },
         "turbo8": {
           "src": "media/case-15/turbo8.mp4",
           "poster": "media/case-15/turbo8.jpg"

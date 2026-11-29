@@ -69,6 +69,7 @@ a { color: inherit; }
 .caption span { font: 11px var(--mono); color: var(--accent); white-space: nowrap; }
 .pending { position: absolute; inset: 0; display: grid; place-content: center; color: #c5d5df; font-size: 13px; }
 .play-error { position: absolute; inset: 0; display: grid; place-content: center; background: #132431; color: white; text-align: center; padding: 1rem; }
+.play-error button { margin-top: 10px; padding: 6px 10px; border: 0; border-radius: 6px; background: var(--play); color: var(--ink); }
 @media (max-width: 1100px) {
   .layout { grid-template-columns: 185px minmax(0, 1fr); gap: 20px; }
   .videos { grid-template-columns: repeat(2, minmax(0, 1fr)); }

@@ -77,7 +77,7 @@ function videoCard(scene, method) {
 }
 
 async function start() {
-  const response = await fetch("./cases.json");
+  const response = await fetch("./cases.json", {cache: "no-cache"});
   if (!response.ok) throw new Error("无法载入案例清单");
   const {cases, methods} = await response.json();
   if (!cases.length) throw new Error("暂无可播放案例");
@@ -106,6 +106,12 @@ async function start() {
       if (position === index) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
     });
+    if (caseNav.scrollWidth > caseNav.clientWidth) {
+      const selected = links[index].getBoundingClientRect();
+      const strip = caseNav.getBoundingClientRect();
+      if (selected.left < strip.left) caseNav.scrollLeft += selected.left - strip.left;
+      if (selected.right > strip.right) caseNav.scrollLeft += selected.right - strip.right;
+    }
     prev.disabled = index === 0;
     next.disabled = index === cases.length - 1;
     videoGrid.querySelectorAll("video").forEach((video) => {
