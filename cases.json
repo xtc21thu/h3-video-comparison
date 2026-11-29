@@ -1,0 +1,482 @@
+{
+  "methods": [
+    {
+      "id": "base50",
+      "name": "H3 Base",
+      "steps": 50
+    },
+    {
+      "id": "turbo8",
+      "name": "LightX2V Turbo",
+      "steps": 8
+    },
+    {
+      "id": "pdd8",
+      "name": "Alibaba PAI PDD",
+      "steps": 8
+    },
+    {
+      "id": "pika6",
+      "name": "Pika H3 Flex",
+      "steps": 6
+    },
+    {
+      "id": "dense4",
+      "name": "FastH3 Dense",
+      "steps": 4
+    },
+    {
+      "id": "pdmd4",
+      "name": "PDMD",
+      "steps": 4
+    }
+  ],
+  "cases": [
+    {
+      "id": "case-01",
+      "title": "1940 年代战地新闻片",
+      "videos": {
+        "base50": {
+          "src": "media/case-01/base50.mp4",
+          "poster": "media/case-01/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-01/turbo8.mp4",
+          "poster": "media/case-01/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-01/pdd8.mp4",
+          "poster": "media/case-01/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-01/pika6.mp4",
+          "poster": "media/case-01/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-01/dense4.mp4",
+          "poster": "media/case-01/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-01/pdmd4.mp4",
+          "poster": "media/case-01/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-02",
+      "title": "部落女猎手逐秒分镜",
+      "videos": {
+        "base50": {
+          "src": "media/case-02/base50.mp4",
+          "poster": "media/case-02/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-02/turbo8.mp4",
+          "poster": "media/case-02/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-02/pdd8.mp4",
+          "poster": "media/case-02/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-02/pika6.mp4",
+          "poster": "media/case-02/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-02/dense4.mp4",
+          "poster": "media/case-02/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-02/pdmd4.mp4",
+          "poster": "media/case-02/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-03",
+      "title": "FPS 游戏实况模拟",
+      "videos": {
+        "base50": {
+          "src": "media/case-03/base50.mp4",
+          "poster": "media/case-03/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-03/turbo8.mp4",
+          "poster": "media/case-03/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-03/pdd8.mp4",
+          "poster": "media/case-03/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-03/pika6.mp4",
+          "poster": "media/case-03/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-03/dense4.mp4",
+          "poster": "media/case-03/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-03/pdmd4.mp4",
+          "poster": "media/case-03/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-04",
+      "title": "高端耳机产品展示",
+      "videos": {
+        "base50": {
+          "src": "media/case-04/base50.mp4",
+          "poster": "media/case-04/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-04/turbo8.mp4",
+          "poster": "media/case-04/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-04/pdd8.mp4",
+          "poster": "media/case-04/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-04/pika6.mp4",
+          "poster": "media/case-04/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-04/dense4.mp4",
+          "poster": "media/case-04/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-04/pdmd4.mp4",
+          "poster": "media/case-04/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-05",
+      "title": "夏日高温饮料广告",
+      "videos": {
+        "base50": {
+          "src": "media/case-05/base50.mp4",
+          "poster": "media/case-05/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-05/turbo8.mp4",
+          "poster": "media/case-05/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-05/pdd8.mp4",
+          "poster": "media/case-05/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-05/pika6.mp4",
+          "poster": "media/case-05/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-05/dense4.mp4",
+          "poster": "media/case-05/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-05/pdmd4.mp4",
+          "poster": "media/case-05/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-06",
+      "title": "金毛犬生活方式短片",
+      "videos": {
+        "base50": {
+          "src": "media/case-06/base50.mp4",
+          "poster": "media/case-06/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-06/turbo8.mp4",
+          "poster": "media/case-06/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-06/pdd8.mp4",
+          "poster": "media/case-06/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-06/pika6.mp4",
+          "poster": "media/case-06/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-06/dense4.mp4",
+          "poster": "media/case-06/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-06/pdmd4.mp4",
+          "poster": "media/case-06/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-07",
+      "title": "奢华香水广告",
+      "videos": {
+        "base50": {
+          "src": "media/case-07/base50.mp4",
+          "poster": "media/case-07/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-07/turbo8.mp4",
+          "poster": "media/case-07/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-07/pdd8.mp4",
+          "poster": "media/case-07/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-07/pika6.mp4",
+          "poster": "media/case-07/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-07/dense4.mp4",
+          "poster": "media/case-07/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-07/pdmd4.mp4",
+          "poster": "media/case-07/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-08",
+      "title": "水彩高定时装一镜到底",
+      "videos": {
+        "base50": {
+          "src": "media/case-08/base50.mp4",
+          "poster": "media/case-08/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-08/turbo8.mp4",
+          "poster": "media/case-08/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-08/pdd8.mp4",
+          "poster": "media/case-08/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-08/pika6.mp4",
+          "poster": "media/case-08/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-08/dense4.mp4",
+          "poster": "media/case-08/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-08/pdmd4.mp4",
+          "poster": "media/case-08/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-09",
+      "title": "A-B-C-D 识字动画",
+      "videos": {
+        "base50": {
+          "src": "media/case-09/base50.mp4",
+          "poster": "media/case-09/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-09/turbo8.mp4",
+          "poster": "media/case-09/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-09/pdd8.mp4",
+          "poster": "media/case-09/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-09/pika6.mp4",
+          "poster": "media/case-09/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-09/dense4.mp4",
+          "poster": "media/case-09/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-09/pdmd4.mp4",
+          "poster": "media/case-09/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-10",
+      "title": "动态引语排版",
+      "videos": {
+        "base50": {
+          "src": "media/case-10/base50.mp4",
+          "poster": "media/case-10/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-10/turbo8.mp4",
+          "poster": "media/case-10/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-10/pdd8.mp4",
+          "poster": "media/case-10/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-10/pika6.mp4",
+          "poster": "media/case-10/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-10/dense4.mp4",
+          "poster": "media/case-10/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-10/pdmd4.mp4",
+          "poster": "media/case-10/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-11",
+      "title": "Hyperpop 节拍网格舞蹈",
+      "videos": {
+        "base50": {
+          "src": "media/case-11/base50.mp4",
+          "poster": "media/case-11/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-11/turbo8.mp4",
+          "poster": "media/case-11/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-11/pdd8.mp4",
+          "poster": "media/case-11/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-11/pika6.mp4",
+          "poster": "media/case-11/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-11/dense4.mp4",
+          "poster": "media/case-11/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-11/pdmd4.mp4",
+          "poster": "media/case-11/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-12",
+      "title": "厨房里的发光生物",
+      "videos": {
+        "base50": {
+          "src": "media/case-12/base50.mp4",
+          "poster": "media/case-12/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-12/turbo8.mp4",
+          "poster": "media/case-12/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-12/pdd8.mp4",
+          "poster": "media/case-12/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-12/pika6.mp4",
+          "poster": "media/case-12/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-12/dense4.mp4",
+          "poster": "media/case-12/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-12/pdmd4.mp4",
+          "poster": "media/case-12/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-13",
+      "title": "超现实洗衣房一镜到底",
+      "videos": {
+        "base50": {
+          "src": "media/case-13/base50.mp4",
+          "poster": "media/case-13/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-13/turbo8.mp4",
+          "poster": "media/case-13/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-13/pdd8.mp4",
+          "poster": "media/case-13/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-13/pika6.mp4",
+          "poster": "media/case-13/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-13/dense4.mp4",
+          "poster": "media/case-13/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-13/pdmd4.mp4",
+          "poster": "media/case-13/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-14",
+      "title": "Live House 吉他演出",
+      "videos": {
+        "base50": {
+          "src": "media/case-14/base50.mp4",
+          "poster": "media/case-14/base50.jpg"
+        },
+        "turbo8": {
+          "src": "media/case-14/turbo8.mp4",
+          "poster": "media/case-14/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-14/pdd8.mp4",
+          "poster": "media/case-14/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-14/pika6.mp4",
+          "poster": "media/case-14/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-14/dense4.mp4",
+          "poster": "media/case-14/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-14/pdmd4.mp4",
+          "poster": "media/case-14/pdmd4.jpg"
+        }
+      }
+    },
+    {
+      "id": "case-15",
+      "title": "街头摄影师瞬间",
+      "videos": {
+        "turbo8": {
+          "src": "media/case-15/turbo8.mp4",
+          "poster": "media/case-15/turbo8.jpg"
+        },
+        "pdd8": {
+          "src": "media/case-15/pdd8.mp4",
+          "poster": "media/case-15/pdd8.jpg"
+        },
+        "pika6": {
+          "src": "media/case-15/pika6.mp4",
+          "poster": "media/case-15/pika6.jpg"
+        },
+        "dense4": {
+          "src": "media/case-15/dense4.mp4",
+          "poster": "media/case-15/dense4.jpg"
+        },
+        "pdmd4": {
+          "src": "media/case-15/pdmd4.mp4",
+          "poster": "media/case-15/pdmd4.jpg"
+        }
+      }
+    }
+  ]
+}

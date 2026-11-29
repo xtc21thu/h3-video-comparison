@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f6f8">
+  <meta name="description" content="同一提示词下对比 MiniMax-H3 的六种生成方案，在线播放原声音视频。">
+  <title>MiniMax-H3 音视频对照</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#comparison">跳到视频对照</a>
+  <div class="page">
+    <header class="masthead">
+      <p class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> MiniMax-H3</p>
+      <p class="technical">1344 × 768 <span>·</span> 24 FPS <span>·</span> 15 秒</p>
+    </header>
+    <section class="intro" aria-labelledby="site-title">
+      <h1 id="site-title">音视频对照</h1>
+      <p>同一条提示词，六种生成方案。选择案例，点击画面播放原声视频。</p>
+    </section>
+    <div class="layout">
+      <aside class="catalog" aria-labelledby="catalog-title">
+        <div class="catalog-heading"><h2 id="catalog-title">案例</h2><span id="case-count"></span></div>
+        <nav id="cases" aria-label="选择案例"></nav>
+      </aside>
+      <main id="comparison">
+        <div class="scene-heading">
+          <div>
+            <p class="scene-number" id="scene-number"></p>
+            <h2 id="scene-title">正在载入案例…</h2>
+          </div>
+          <div class="scene-navigation">
+            <button id="prev" type="button" aria-label="上一个案例">←</button>
+            <button id="next" type="button" aria-label="下一个案例">→</button>
+          </div>
+        </div>
+        <div class="videos" id="videos"></div>
+        <noscript><p>请启用 JavaScript 来选择案例和播放视频。</p></noscript>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
