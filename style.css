@@ -86,3 +86,17 @@ a { color: inherit; }
   .videos { grid-template-columns: 1fr; }
   .technical { font-size: 10px; }
 }
+.feature-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 8px 11px;
+  border: 1px solid #bfd9e7;
+  border-radius: 6px;
+  background: var(--selection);
+  color: var(--accent);
+  font-weight: 650;
+  text-decoration: none;
+}
+.feature-link:hover { border-color: var(--accent); }
