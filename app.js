@@ -33,12 +33,6 @@ function videoCard(scene, method) {
     viewport.append(pending);
     return card;
   }
-  if (typeof media.seconds === "number") {
-    const timing = document.createElement("span");
-    timing.textContent = `8×MI355X · ${media.seconds.toFixed(3)} 秒`;
-    timing.title = "生成耗时，包含采样、音视频解码和 MP4 编码";
-    caption.append(timing);
-  }
 
   const button = document.createElement("button");
   button.className = "poster-button";
@@ -85,7 +79,7 @@ function videoCard(scene, method) {
 }
 
 async function start() {
-  const response = await fetch("./cases.json?v=3519", {cache: "no-cache"});
+  const response = await fetch("./cases.json?v=fg03-15", {cache: "no-cache"});
   if (!response.ok) throw new Error("无法载入案例清单");
   const {cases, methods} = await response.json();
   if (!cases.length) throw new Error("暂无可播放案例");

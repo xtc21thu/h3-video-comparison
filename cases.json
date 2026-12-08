@@ -30,8 +30,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-01/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-01/mi355x.webp",
-          "seconds": 18.448
+          "poster": "media/fg03-strict-15/case-01/mi355x.webp"
         }
       }
     },
@@ -51,8 +50,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-02/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-02/mi355x.webp",
-          "seconds": 25.87
+          "poster": "media/fg03-strict-15/case-02/mi355x.webp"
         }
       }
     },
@@ -72,8 +70,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-03/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-03/mi355x.webp",
-          "seconds": 25.728
+          "poster": "media/fg03-strict-15/case-03/mi355x.webp"
         }
       }
     },
@@ -93,8 +90,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-04/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-04/mi355x.webp",
-          "seconds": 25.41
+          "poster": "media/fg03-strict-15/case-04/mi355x.webp"
         }
       }
     },
@@ -114,8 +110,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-05/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-05/mi355x.webp",
-          "seconds": 25.778
+          "poster": "media/fg03-strict-15/case-05/mi355x.webp"
         }
       }
     },
@@ -135,8 +130,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-06/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-06/mi355x.webp",
-          "seconds": 25.731
+          "poster": "media/fg03-strict-15/case-06/mi355x.webp"
         }
       }
     },
@@ -156,8 +150,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-07/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-07/mi355x.webp",
-          "seconds": 25.674
+          "poster": "media/fg03-strict-15/case-07/mi355x.webp"
         }
       }
     },
@@ -177,8 +170,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-08/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-08/mi355x.webp",
-          "seconds": 25.604
+          "poster": "media/fg03-strict-15/case-08/mi355x.webp"
         }
       }
     },
@@ -198,8 +190,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-09/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-09/mi355x.webp",
-          "seconds": 25.697
+          "poster": "media/fg03-strict-15/case-09/mi355x.webp"
         }
       }
     },
@@ -219,8 +210,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-10/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-10/mi355x.webp",
-          "seconds": 19.111
+          "poster": "media/fg03-strict-15/case-10/mi355x.webp"
         }
       }
     },
@@ -240,8 +230,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-11/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-11/mi355x.webp",
-          "seconds": 25.015
+          "poster": "media/fg03-strict-15/case-11/mi355x.webp"
         }
       }
     },
@@ -261,8 +250,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-12/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-12/mi355x.webp",
-          "seconds": 25.943
+          "poster": "media/fg03-strict-15/case-12/mi355x.webp"
         }
       }
     },
@@ -282,8 +270,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-13/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-13/mi355x.webp",
-          "seconds": 25.22
+          "poster": "media/fg03-strict-15/case-13/mi355x.webp"
         }
       }
     },
@@ -303,8 +290,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-14/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-14/mi355x.webp",
-          "seconds": 25.271
+          "poster": "media/fg03-strict-15/case-14/mi355x.webp"
         }
       }
     },
@@ -324,8 +310,7 @@
         },
         "mi355x": {
           "src": "media/fg03-strict-15/case-15/mi355x.mp4",
-          "poster": "media/fg03-strict-15/case-15/mi355x.webp",
-          "seconds": 25.115
+          "poster": "media/fg03-strict-15/case-15/mi355x.webp"
         }
       }
     }

@@ -65,7 +65,6 @@ a { color: inherit; }
 .poster-button:hover .play { background: #ffe9b1; }
 .caption { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 10px 12px; min-height: 45px; }
 .caption strong { font-size: 13px; }
-.caption span { font: 11px var(--mono); color: var(--accent); white-space: nowrap; }
 .pending { position: absolute; inset: 0; display: grid; place-content: center; color: #c5d5df; font-size: 13px; }
 .play-error { position: absolute; inset: 0; display: grid; place-content: center; background: #132431; color: white; text-align: center; padding: 1rem; }
 .play-error button { margin-top: 10px; padding: 6px 10px; border: 0; border-radius: 6px; background: var(--play); color: var(--ink); }
