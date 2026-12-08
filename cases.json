@@ -1,484 +1,331 @@
 {
   "methods": [
     {
-      "id": "base50",
-      "name": "H3 Base",
-      "steps": 50
+      "id": "baseline",
+      "name": "历史基准"
     },
     {
-      "id": "turbo8",
-      "name": "LightX2V Turbo",
-      "steps": 8
+      "id": "h200",
+      "name": "H200 · FG03 最优版本"
     },
     {
-      "id": "pdd8",
-      "name": "Alibaba PAI PDD",
-      "steps": 8
-    },
-    {
-      "id": "pika6",
-      "name": "Pika H3 Flex",
-      "steps": 6
-    },
-    {
-      "id": "dense4",
-      "name": "FastH3 Dense",
-      "steps": 4
-    },
-    {
-      "id": "pdmd4",
-      "name": "PDMD",
-      "steps": 4
+      "id": "mi355x",
+      "name": "MI355X · 优化后严格无损"
     }
   ],
   "cases": [
     {
       "id": "case-01",
       "title": "1940 年代战地新闻片",
+      "original": "Create a 15-second ultra-photorealistic live-action war sequence set in the United States in 1947, designed to look like authentic historical footage captured on a 1940s film camera. The entire scene must feel grounded, documentary-like, raw, and physically realistic.\nEnvironment: A rural American town in 1947 with wooden houses, old brick buildings, telephone poles, dirt roads, vintage American cars from the 1940s, wooden fences, farmland, and period-accurate street details. Overcast afternoon light, light fog, drifting smoke, dust in the air, damaged buildings, scattered debris, and a tense wartime atmosphere.\nCharacters: American soldiers wearing historically accurate late-1940s military uniforms, helmets, boots, and equipment. Civilians wear authentic 1940s American clothing. Natural faces, realistic skin texture, sweat, dirt, fatigue, and believable body movements.\n0–3s — Establishing Shot:\nWide handheld shot of a quiet rural American street suddenly filled with smoke and confusion. Vintage 1940s vehicles are parked along the road while soldiers move quickly between wooden buildings. Civilians rush toward safer areas.\n3–6s — Tension:\nCamera moves through the street at shoulder height, following several soldiers as distant gunfire is heard. They immediately react and take cover behind a vintage vehicle and a brick wall. Their movements are cautious and realistic.\n6–10s — Combat:\nFast handheld tracking shot as the soldiers move between cover while distant gunfire impacts the environment. Small pieces of wood, dust, and debris fall naturally from nearby impacts. Weapon recoil, movement, and body weight must be physically accurate. Keep the violence realistic and restrained.\n10–13s — Human Moment:\nCamera briefly focuses on a soldier helping an injured civilian move behind cover. Their breathing, facial expressions, body language, and movement should feel natural and unscripted.\n13–15s — Final Shot:\nCamera pulls back into a wide shot of the American town as smoke slowly moves through the street. Soldiers remain behind cover while vintage vehicles and damaged buildings fill the background. The scene ends with an authentic, tense 1940s documentary feeling.\nVisual Style: Ultra-photorealistic live-action, authentic 1940s American environment, vintage 35mm film texture, subtle film grain, natural imperfections, realistic exposure, handheld documentary cinematography, muted historical color palette, realistic smoke and dust, natural shadows, accurate depth of field.\nPhysics: Strictly obey real-world gravity, momentum, inertia, friction, recoil, weight, collision physics, and human biomechanics. No exaggerated explosions, impossible movements, superhero behavior, or choreographed-looking combat.\nNegative Prompt: modern buildings, modern cars, smartphones, modern clothing, modern weapons, futuristic technology, CGI appearance, video-game graphics, fantasy, superhero action, excessive explosions, excessive blood, gore, impossible physics, unrealistic recoil, slow-motion physics, distorted faces, extra limbs, floating objects, plastic skin, artificial-looking environments.",
+      "prompt": "Facial Realism, dycm, integrated_multimodal_description: A 15-second theatrical 35mm live-action war film sequence set in a rural American town in 1947, shot on Kodak Vision3 5219 film stock with Saving Private Ryan style bleach-bypass cinematography, moody late-afternoon golden-amber backlit storm light, deep chiaroscuro shadows, and continuous spatial flow along one smoke-filled dirt Main Street.\nShared continuous world layout: One continuous 1947 rural American dirt Main Street receding into heavy backlit battlefield haze—weathered soot-stained red brick buildings with one dusty dark 1940s sedan parked flush against the far-left curb, a wide completely unobstructed ochre dirt road down the center strewn with scattered splintered wooden planks and billowing backlit charcoal-gold battlefield smoke (no extra cars blocking the running lane), weathered peeling-paint wooden houses, dark wooden picket fence, one dark 1940s sedan parked tight against the far-right curb, and wooden telephone poles along the right side, unified under dramatic moody late-afternoon golden-amber overcast backlight, deep rich shadows, silky filmic highlight roll-off, and consistent 35mm theatrical bleach-bypass color grading across all shots.\nGlobal anti-drift, non-overlapping & physical consistency lock: Maintain a strict constant headcount of exactly two distinct soldiers throughout Shots 1–2 with clear lateral separation between their bodies so they never cross paths, merge, split, pop out of occlusion, clip into vehicles, or flip facing direction; every running person moves cleanly in the exact direction their chest and toes face, casting a crisp deep dark ambient-occlusion contact shadow directly beneath each planted boot or shoe sole on the dusty dirt road with firm heel-to-toe weight transfer and zero foot-sliding, backward moonwalking, hovering, or morphing.\nSubject & scene anchors: [identity] 1947 American rural war feature film, theatrical 35mm Kodak 5219 cinema cinematography, moody bleach-bypass warm amber and deep olive-charcoal film palette, shallow cinema depth of field, authentic set weathering and battle grime\nEnvironment, wardrobe & film style: War-torn 1947 rural American town with weathered peeling clapboard houses, soot-darkened red brick buildings, wide dusty unpaved dirt road strewn with splintered wood debris, dusty vintage 1940s sedans parked tight to the outer curbs, and heavy billowing charcoal-and-amber backlit smoke and floating dust motes across every shot. Two soldiers in dirty olive-drab 1940s wool uniforms, heavy leather combat boots, matte steel helmets, and canvas webbing with sweat and soot smudges on their faces; civilians in muted dark 1940s wool coats and period dresses. Theatrical 35mm cinema cinematography shot on vintage spherical cinema primes with shallow depth of field, natural foreground-background bokeh, warm backlit halation in the smoke and cloudy sky, deep shadow contrast, silky highlight roll-off with zero digital clipping, subtle organic 35mm film grain, and natural optical vignette.\n\n[Shot 1 | 00:00.000–00:03.000 | Opening Shot (3.0s)]\nFirst-frame anchor: Theatrical 35mm wide establishing frame at eye level looking down the scarred 1947 rural dirt Main Street into a moody late-afternoon golden-amber backlit storm sky—weathered peeling-paint wooden houses and dark 1940s sedans parked flush against the left and right curbs, splintered wooden planks scattered across the foreground dirt, and a thick low-lying bank of golden-charcoal battlefield smoke rolling ankle-high across the mid-street.\nCamera & action: Stable handheld 35mm cinema wide shot (zero forward camera glide so the dirt road stays rock-solid). Across the near-foreground lower third—at large, crisp scale—three civilians in dark 1940s wool coats and period dresses hurry diagonally rightward across the dirt road toward shelter on the right porch, while right behind them in the near-midground (clear 3/4 side profile, NEVER tiny figures running head-on down the vanishing point) two olive-drab soldiers sprint diagonally from the left brick alley across the smoky dirt lane toward the right cover, kicking up low dust through the drifting ankle-high smoke.\nGround-contact physics: Foreground civilians' shoes and near-midground soldiers' heavy leather boots strike flat and solidly onto the dusty dirt road with wide visible stride separation, deep knee flexion, kicked-up dust puffs, and dark dense ambient-occlusion contact shadows directly beneath every planted sole—zero tiny floating figures at the vanishing point, zero hovering boots, and zero sliding.\n\n[Shot 2 | 00:03.000–00:06.000 | Match-on-Action Continuity Cut (3.0s)]\nAt 00:03.000, smooth match-on-action continuity cut closer along the same smoky Main Street corridor (preserving the exact 180-degree camera side, same moody golden-amber backlit haze, same dark 1940s sedan on the left, and same weathered red brick building wall on the right).\nFirst-frame anchor: Dynamic low-shoulder 50mm cinema medium shot with shallow depth of field framing the exact same two grime-streaked soldiers sprinting straight forward TOWARD the camera down the open gap between the dusty dark 1940s sedan on the left and the rough red brick wall on the right, spaced clearly side-by-side with zero body overlap, warm amber backlight rim-lighting their matte helmets and swirling smoke.\nCamera & action: Urgent handheld 50mm cinema tracking shot with shallow background bokeh moving slightly backward along the exact street axis as muffled distant gunfire erupts; keeping both soldiers clearly separated and continuously visible side-by-side (never crossing in front of each other), they decelerate firmly and drop into tight crouched cover—the left soldier bracing solidly behind the dark sedan's glossy-dusty rear fender and the right soldier bracing tightly against the rough red brick wall—looking sharply ahead with gritty, tense cinema framing.\nGround-contact physics: Both soldiers' heavy leather boots dig firmly and skid slightly into the ochre dirt as they brake, casting crisp deep contact shadows beneath every sole, while their dirt-stained hands brace solidly against the dark sedan's metal fender and rough red bricks with zero body pass-through or sudden popping.\n\n[Shot 3 | 00:06.000–00:10.000 | Match-on-Action Continuity Cut (4.0s)]\nAt 00:06.000, smooth match-on-action continuity cut along the same street corner and direction of travel (retaining the exact damaged soot-stained red brick wall, weathered dark wooden picket fence, parked dark 1940s sedan nearby, scattered wood planks on dirt, and warm golden-backlit smoke).\nFirst-frame anchor: Low waist-height 35mm cinema tracking shot beside the same damaged red brick building and weathered wooden fence, catching one dirt-smudged soldier sprinting across the debris-strewn dirt in dramatic side-key and warm golden rim light as wood splinters and backlit dust rain down from bullet impacts on the timber eaves, while the frightened injured woman in a dark 1940s coat huddles against the wooden fence on the right.\nCamera & action: Fast low-angle handheld 35mm cinema tracking shot moving laterally along the same axis beside the weathered wooden fence and porch with cinematic shallow depth of field; the soldier darts cleanly across the clear dirt lane, fires a quick covering burst toward the left, and drops solidly to his knees beside the frightened dark-coated woman against the wooden fence, wrapping a protective arm around her as thick backlit smoke drifts across frame.\nGround-contact physics: The soldier's boots dig firmly into the dirt road with bent knees and crisp dark contact shadows beneath every planted foot, rifle stock transfers realistic recoil into his braced shoulder, wood splinters and dust fall naturally under gravity, and his knees plant solidly on the ground beside the woman without clipping or sliding.\n\n[Shot 4 | 00:10.000–00:13.000 | Match-on-Action Continuity Cut (3.0s)]\nAt 00:10.000, smooth match-on-action continuity cut closer onto the exact same dirt-smudged soldier and frightened injured civilian pressed against the same weathered wooden fence and red brick wall, with the same dusty dark 1940s sedan and golden-backlit smoke softly blurred in the background.\nFirst-frame anchor: Intimate chest-height 50mm cinema two-shot close-up with rich chiaroscuro side lighting and shallow depth of field, holding on the same soot-streaked soldier gripping and shielding the terrified dark-coated woman against the weathered timber fence while the dark vintage sedan and golden hazy street melt into creamy cinema bokeh behind them.\nCamera & action: Steady handheld 50mm cinema close-up at chest height capturing authentic sweat, dirt smudges, raw fear, heavy breathing, and intense eye contact as warm late-afternoon side light sculpts their faces against deep rich shadows, with subtle organic 35mm film grain and natural camera poise.\nGround-contact physics: The soldier's hands, shoulders, and arms hold solid physical contact while shielding the woman against the weathered wooden fence, natural fabric folds and breathing motion with zero anatomical distortion or hand-merging.\n\n[Shot 5 | 00:13.000–00:15.000 | Match-on-Action Continuity Cut (2.0s)]\nAt 00:13.000, smooth continuity cut back out to the exact same receding 1947 rural dirt Main Street corridor from Shot 1 (matching the exact parked dusty dark 1940s sedans on far left and far right curbs, weathered red brick building, wooden houses, scattered debris, and moody late-afternoon golden-amber backlit storm sky).\nFirst-frame anchor: Dramatic 35mm wide cinema establishing frame looking down the scarred smoky Main Street framed between the two parked vintage sedans, with thick charcoal-and-amber sunlit smoke rolling heavily across the empty open street while crouched soldiers remain dimly visible behind cover along the shadowed walls.\nCamera & action: Slow, solemn handheld 35mm cinema pull-back at eye level through drifting backlit smoke, revealing the deserted war-scarred street, weathered wooden houses, and parked 1940s cars under brooding golden-gray clouds, ending with the unmistakable gravitas of a classic 35mm war feature film.\nGround-contact physics: Crouched soldiers remain firmly grounded in shadow behind cover with crisp contact shadows, parked vintage cars sit heavy and motionless on the dirt road, and volumetric smoke drifts naturally with slow air currents.\n\nPhysics & negative constraints: Strict adherence to real-world gravity, momentum, friction, and biomechanics; no exaggerated Hollywood fireballs, impossible stunts, or choreographed combat. Strictly exclude tiny distant floating stick-figures at the vanishing point, hovering feet, tiptoe floating steps, characters walking backward while facing away, misaligned or flipped torsos, people merging or splitting, people clipping through parked cars, extra cars blocking the center lane, modern buildings or clothing, flat bright digital video lighting, harsh clipped white skies, CGI artifacts, and physically impossible actions.\nAnti-drift & continuity discipline: Maintain one continuous moody golden-backlit 1947 Main Street geography, consistent 180-degree camera axis, uniform 35mm bleach-bypass theatrical color grade, large legible foreground/near-midground character scale in Shot 1, constant well-separated two-soldier headcount in Shots 1–2, and shared landmarks across every cut (each shot <= 4.0s); every standing or running person casts a crisp deep dark ambient-occlusion contact shadow directly beneath each planted boot or shoe sole, with locked boot-to-ground friction and zero floating, backward sliding, overlapping, or abrupt scene teleportation.\n\noverall_soundscape: Distant muffled gunfire, heavy boots crunching on dusty dirt and wood debris, splintering timber falling, and tense heavy breathing.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-01/base50.mp4",
-          "poster": "media/case-01/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-01/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-01/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-01/turbo8.mp4",
-          "poster": "media/case-01/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-01/h200.mp4",
+          "poster": "media/fg03-strict-15/case-01/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-01/pdd8.mp4",
-          "poster": "media/case-01/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-01/pika6.mp4",
-          "poster": "media/case-01/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-01/dense4.mp4",
-          "poster": "media/case-01/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-01/pdmd4.mp4",
-          "poster": "media/case-01/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-01/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-01/mi355x.webp",
+          "seconds": 18.448
         }
       }
     },
     {
       "id": "case-02",
       "title": "部落女猎手逐秒分镜",
+      "original": "15-second cinematic historical fiction set in a medieval Central Asian forest. A young nomadic huntress in a fur-trimmed leather coat and embroidered belt rides the same black horse throughout. 0–2s: an aerial view descends through mist and shafts of sunlight to meet her riding between the pines. 2–4s: track alongside the horse, then cut to her alert expression. 4–6s: reveal a small tribal camp among the trees, with canvas tents and cooking smoke. 6–8s: she notices a deer in a clearing. 8–10s: close shots of her wooden bow rising and a brief arrow flight; cut away before impact. 10–12s: follow the horse back along the trail. 12–15s: she enters the camp as people turn toward her and gather. Authentic leather and woven fabrics, amber light, quiet camp ambience, hoofbeats and forest wind, no modern objects or captions.",
+      "prompt": "Facial Realism, dycm, integrated_multimodal_description: A young nomadic huntress in a fur-trimmed leather coat rides a black horse through a medieval Central Asian forest, spots a deer, and returns to a tribal camp where villagers gather around her.\nShared world & location layout: Location A: Dense pine forest with tall trees, soft mist, and dappled amber sunlight. Location B: Small tribal camp with canvas tents, cooking smoke, and woven fabrics. Location C: Open forest clearing with dry grass and scattered rocks. No props bleed between locations.\nEntity persistence & camera perspective lock: One young huntress with dark hair, fur-trimmed leather coat, and embroidered belt rides one black horse. Camera maintains third-person perspective, keeping the huntress and horse at legible mid/near scale in all shots.\nVisual style & lighting: Cinematic historical fiction with authentic leather textures, woven fabrics, and warm amber lighting. Soft mist and shafts of sunlight create a moody, atmospheric forest environment.\nText & label hygiene: Strictly no text, captions, logos, or watermarks. All surfaces are blank and unlabeled.\n\n[Shot 1 | 00:00.000–00:02.000 | Opening Shot (2.00s) | Location: Location A]\nOpening frame anchor: High aerial view descending through mist, showing the huntress on her black horse between tall pine trunks.\nCamera & action: Smooth aerial descent from high above to mid-height, framing the huntress and horse at 3/4 scale in the center of the frame. The camera descends through mist and shafts of sunlight to reveal the huntress riding steadily between the pines.\nPhysical grounding & stability: Firm contact shadows under the horse's hooves on the forest floor, steady weight transfer as the horse walks, and natural mist drifting around the trees.\n\n[Shot 2 | 00:02.000–00:04.000 | Match-on-Action Cut (2.00s) | Location: Location A]\nAt 00:02.000, smooth match-on-action continuity cut: Stays in Location A, preserving the same forest landmarks and 180-degree camera side. Action handoff: The tracking shot transitions to a close-up of the huntress's face as she notices something ahead.\nOpening frame anchor: Side-tracking shot alongside the horse, showing the huntress's profile and the forest moving past.\nCamera & action: Smooth lateral tracking shot at eye level, keeping the huntress and horse in the left third of the frame. The camera tracks alongside the horse, then cuts to a close-up of the huntress's alert expression as she scans the forest.\nPhysical grounding & stability: Steady hoofbeats on the dirt path, subtle fabric movement in the huntress's coat, and consistent lighting from the dappled sunlight.\n\n[Shot 3 | 00:04.000–00:06.000 | Match-on-Action Cut (2.00s) | Location: Location B]\nAt 00:04.000, smooth match-on-action continuity cut: Transitions to Location B, carrying the same huntress and horse identity. Action handoff: The huntress rides into view from the forest edge, approaching the camp.\nOpening frame anchor: Wide shot revealing the tribal camp among the trees, with canvas tents and cooking smoke visible.\nCamera & action: Slow push-in from a wide establishing shot to a medium shot of the camp, keeping the tents and smoke in the background. The camera reveals the small tribal camp, showing canvas tents and cooking smoke rising from a fire pit.\nPhysical grounding & stability: Canvas tent seams flex under wind pressure, fire embers pulse with steady thermal convection, and the horse's hooves compress the packed earth of the camp path.\n\n[Shot 4 | 00:06.000–00:08.000 | Match-on-Action Cut (2.00s) | Location: Location C]\nAt 00:06.000, smooth match-on-action continuity cut: Transitions to Location C, maintaining the huntress's wardrobe and horse markings. Action handoff: The huntress's gaze shifts from the camp to the deer in the clearing.\nOpening frame anchor: Medium shot of the huntress on her horse, looking toward an open clearing where a deer is visible.\nCamera & action: Static medium shot focusing on the huntress's face and the deer in the background clearing. The huntress notices a deer in the clearing, her eyes widening slightly as she focuses on the animal.\nPhysical grounding & stability: The deer stands still in the clearing, its legs firmly planted on the dry grass, while the huntress remains steady on her horse.\n\n[Shot 5 | 00:08.000–00:10.000 | Match-on-Action Cut (2.00s) | Location: Location C]\nAt 00:08.000, smooth match-on-action continuity cut: Stays in Location C, preserving the same clearing and lighting. Action handoff: The arrow flight cuts away before impact, transitioning to the huntress riding back.\nOpening frame anchor: Close-up of the huntress's hands raising her wooden bow, with the arrow nocked and ready.\nCamera & action: Tight close-up on the bow and arrow, then a quick cut to the arrow flying through the air before cutting away. The huntress raises her wooden bow, draws the string, and releases the arrow, which flies briefly before the cut.\nPhysical grounding & stability: Firm grip on the bow, smooth draw of the string, and crisp arrow flight through the air with no impact shown.\n\n[Shot 6 | 00:10.000–00:12.000 | Match-on-Action Cut (2.00s) | Location: Location A]\nAt 00:10.000, smooth match-on-action continuity cut: Returns to Location A, maintaining the same forest landmarks and 180-degree camera side. Action handoff: The huntress rides away from the clearing, heading back toward the camp.\nOpening frame anchor: Side-tracking shot of the huntress riding back along the forest trail, with the pines passing by.\nCamera & action: Smooth lateral tracking shot at mid-height, keeping the huntress and horse in the center of the frame. The camera follows the horse back along the trail, showing the huntress riding steadily through the forest.\nPhysical grounding & stability: Steady hoofbeats on the dirt path, consistent dappled sunlight, and natural movement of the forest foliage.\n\n[Shot 7 | 00:12.000–00:15.000 | Match-on-Action Cut (3.00s) | Location: Location B]\nAt 00:12.000, smooth match-on-action continuity cut: Stays in Location B, preserving the same camp layout and lighting. Action handoff: The huntress dismounts, and the villagers gather around her, ending the sequence.\nOpening frame anchor: Wide shot of the huntress entering the tribal camp, with villagers turning toward her and gathering.\nCamera & action: Slow pull-back from a medium shot of the huntress to a wide shot of the camp, showing the villagers gathering around her. The huntress enters the camp, and the villagers turn toward her, gathering around as she dismounts.\nPhysical grounding & stability: Firm contact shadows under the horse's hooves, natural movement of the villagers' woven fabrics, and warm amber light from the cooking fire.\n\nNegative & anti-artifact rules: No modern objects, no floating limbs, no morphing faces, no duplicate characters, no vanishing subjects, no screen shake, no flickering lights.\nContinuity discipline: Keep every shot <= 4.0s with consistent subject identity, legible mid/near character scale, strict separation between distinct locations (no cross-location prop leakage), zero sudden character disappearance, and solid physical grounding.\n\noverall_soundscape: Quiet forest ambience with wind rustling through pines, steady hoofbeats on dirt, distant cooking fire crackle, and soft fabric rustling as the huntress moves. No music or voiceover.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-02/base50.mp4",
-          "poster": "media/case-02/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-02/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-02/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-02/turbo8.mp4",
-          "poster": "media/case-02/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-02/h200.mp4",
+          "poster": "media/fg03-strict-15/case-02/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-02/pdd8.mp4",
-          "poster": "media/case-02/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-02/pika6.mp4",
-          "poster": "media/case-02/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-02/dense4.mp4",
-          "poster": "media/case-02/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-02/pdmd4.mp4",
-          "poster": "media/case-02/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-02/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-02/mi355x.webp",
+          "seconds": 25.87
         }
       }
     },
     {
       "id": "case-03",
       "title": "FPS 游戏实况模拟",
+      "original": "A 15-second capture from a fictional first-person action video game, with a continuous in-engine player viewpoint. A smoky industrial arena opens onto concrete barricades, cargo containers and wrecked vehicles. Start looking through a circular scope as a burst of stylized game effects illuminates the fog. The camera lowers the scope, bobs with footsteps along the road, briefly looks left and right, then raises the scope for the final beat. Keep a generic, original HUD stationary: compass above, small radar at lower left, ammo display at lower right. Screen shake, directional sound, sparks, orange firelight, cool smoke, no logos or gore.",
+      "prompt": "integrated_multimodal_description: A continuous first-person view in a smoky industrial arena, starting with a scope, lowering to walk and look around, then raising the scope again.\nShared world & location layout: A foggy industrial zone with concrete barricades, stacked cargo containers, and wrecked vehicles under orange firelight.\nEntity persistence & camera perspective lock: One continuous first-person player viewpoint; the weapon scope is the only moving prop, remaining consistent in size and position relative to the frame edges.\nVisual style & lighting: Moody, high-contrast game graphics with cool blue smoke, warm orange firelight, and stylized particle effects.\nText & label hygiene: Completely blank surfaces with no logos or brand names; only a generic, original HUD with a compass, radar, and ammo display is visible.\n\n[Beat 1 | 00:00.000–00:03.750 | Continuous Single-Take Opening (3.75s) | Location: industrial_arena]\nOpening frame anchor: First-person view through a circular scope, centered on a distant wrecked vehicle amidst cool smoke.\nCamera & action: Static scope view with a slight zoom-in effect as stylized game effects burst through the fog. The player aims through the scope as a burst of orange sparks and light illuminates the smoky air.\nPhysical grounding & stability: Stable, locked aim with minimal vibration, focusing on the distant target through the scope's glass lens.\n\n[Beat 2 | 00:03.750–00:07.500 | Unbroken Continuous Camera Move — NO CUT (3.75s) | Location: industrial_arena]\nAt 00:03.750, seamless unbroken camera continuation (zero cut, zero jump): Smooth downward tilt from the scope view to the full first-person perspective, continuing directly into the walking motion.\nOpening frame anchor: Scope lowers out of frame, revealing the full first-person view of the concrete road ahead.\nCamera & action: Smooth downward tilt as the scope drops, followed by a steady forward walk with natural head-bobbing. The player lowers the scope and begins walking forward along the road, passing a concrete barricade on the left.\nPhysical grounding & stability: Rhythmic vertical camera bobbing synchronized with heavy footsteps, showing firm weight transfer on the concrete ground.\n\n[Beat 3 | 00:07.500–00:11.250 | Unbroken Continuous Camera Move — NO CUT (3.75s) | Location: industrial_arena]\nAt 00:07.500, seamless unbroken camera continuation (zero cut, zero jump): Continues the forward walking motion from the previous beat, adding a smooth horizontal pan to scan the surroundings.\nOpening frame anchor: First-person view mid-stride, facing a gap between two cargo containers.\nCamera & action: Horizontal pan left then right, scanning the environment while continuing to walk slowly. The player briefly looks left at a wrecked vehicle, then pans right to check behind a cargo container.\nPhysical grounding & stability: Head rotation induces a slight lateral shift in the horizon line while the body's forward momentum remains steady, keeping the feet planted firmly on the uneven concrete surface without breaking stride.\n\n[Beat 4 | 00:11.250–00:15.000 | Unbroken Continuous Camera Move — NO CUT (3.75s) | Location: industrial_arena]\nAt 00:11.250, seamless unbroken camera continuation (zero cut, zero jump): Continues the forward motion from the previous beat, transitioning into a smooth upward tilt to raise the scope for the final aim.\nOpening frame anchor: First-person view facing a distant target area, with the scope beginning to rise into the frame.\nCamera & action: Smooth upward tilt as the scope rises, ending in a locked aim through the circular lens. The player raises the scope again, centering on a distant point as the final beat concludes.\nPhysical grounding & stability: Camera stabilizes as the scope locks into place, with the head-bobbing ceasing to indicate a stationary aim.\n\nNegative & anti-artifact rules: No gore, no text captions, no watermarks, no sudden camera jumps, and no character duplication.\nContinuity discipline: Strictly ONE uninterrupted continuous take from 00:00.000 to 00:15.000 with ZERO hard cuts, ZERO jump cuts, ZERO perspective teleports, ZERO disappearing subjects, and steady physical grounding throughout.\n\noverall_soundscape: Heavy, rhythmic footsteps on concrete mixed with distant industrial hums, directional gunfire echoes, and the mechanical click of the scope raising and lowering.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-03/base50.mp4",
-          "poster": "media/case-03/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-03/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-03/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-03/turbo8.mp4",
-          "poster": "media/case-03/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-03/h200.mp4",
+          "poster": "media/fg03-strict-15/case-03/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-03/pdd8.mp4",
-          "poster": "media/case-03/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-03/pika6.mp4",
-          "poster": "media/case-03/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-03/dense4.mp4",
-          "poster": "media/case-03/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-03/pdmd4.mp4",
-          "poster": "media/case-03/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-03/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-03/mi355x.webp",
+          "seconds": 25.728
         }
       }
     },
     {
       "id": "case-04",
       "title": "高端耳机产品展示",
+      "original": "Luxury studio product film. A thin strip of light glides across a black headphone cushion and brushed metal hinge. The camera pulls back as the headphones rotate over a glossy black pedestal. In the final beat, the ear cushions and driver assemblies briefly separate in a precise exploded view and snap into alignment. Restrained rim light, stable geometry, no captions.",
+      "prompt": "integrated_multimodal_description: A sleek black luxury headphone rotates on a glossy pedestal under a single gliding light strip, ending in a precise exploded view that snaps back into alignment.\nShared world & location layout: Minimalist dark studio with a central glossy black cylindrical pedestal and a single overhead light source casting a thin moving highlight.\nEntity persistence & camera perspective lock: One matte black over-ear headphone with brushed metal hinges remains the sole subject; camera maintains a continuous third-person orbit around the pedestal without perspective shifts.\nVisual style & lighting: High-contrast studio lighting with a sharp white rim light strip, deep black background, and crisp reflections on the glossy pedestal surface.\nText & label hygiene: Completely blank, smooth, unlabeled product surfaces with zero captions, logos, brand names, or watermarks visible anywhere in the frame.\n\n[Single Continuous Unbroken Shot | 00:00.000–00:15.000 | Location: studio_pedestal]\nOpening frame anchor: Extreme close-up of the black leather ear cushion and brushed metal hinge, with a thin white light strip just beginning to touch the surface.\nContinuous unbroken camera & action progression: From 0.0s to 3.8s, Macro lens at eye level, slowly pulling back to reveal the full headphone silhouette against the dark background. The thin strip of light glides smoothly across the black cushion and brushed metal hinge, highlighting the texture and geometry. From 3.8s to 7.5s, seamlessly continuing the exact same unbroken camera move (The camera continues its smooth pull-back and orbital motion directly from the previous frame, maintaining the same distance and angle relative to the rotating product.) Smooth continuous pull-back and slight orbital movement around the pedestal, maintaining a stable third-person perspective. The headphones rotate slowly over the glossy black pedestal as the camera pulls back, revealing the full product form. From 7.5s to 11.2s, seamlessly continuing the exact same unbroken camera move (The camera remains locked in its high-angle position, continuing the unbroken take as the components begin their precise separation sequence.) Locked tripod view at a slight high angle, focusing on the precise alignment of the driver assemblies. The ear cushions and driver assemblies briefly separate in a precise exploded view, revealing the internal components. From 11.2s to 15.0s, seamlessly continuing the exact same unbroken camera move (The camera holds its locked high-angle position through the final snap, ending the 15-second take with the product fully assembled and stable.) Locked tripod view at a slight high angle, capturing the final snap into alignment. The separated components snap back into their original alignment, completing the product assembly with a precise mechanical motion.\nPhysical grounding & motion stability throughout take: Firm contact between the light source and the rigid metal hinge creates a sharp, stable reflection without any flickering or distortion. The headphone rotates with perfect mechanical stability on its invisible axis, casting a clean, symmetrical reflection on the glossy pedestal. Each component moves in a straight, controlled line with zero wobble, maintaining rigid symmetric geometry during the separation. The components lock together with a firm, stable click, ensuring no residual movement or vibration after alignment.\n\nNegative & anti-artifact rules: No text, no flickering, no geometric distortion, no floating parts, no sudden cuts, and no extraneous objects entering the frame.\nContinuity discipline: Strictly ONE uninterrupted continuous take from 00:00.000 to 00:15.000 with ZERO hard cuts, ZERO jump cuts, ZERO perspective teleports, ZERO disappearing subjects, and steady physical grounding throughout.\n\noverall_soundscape: A low, steady studio hum underlies a soft, rhythmic whoosh as the light strip glides across the metal, punctuated by a crisp mechanical click when the exploded parts snap into alignment.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-04/base50.mp4",
-          "poster": "media/case-04/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-04/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-04/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-04/turbo8.mp4",
-          "poster": "media/case-04/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-04/h200.mp4",
+          "poster": "media/fg03-strict-15/case-04/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-04/pdd8.mp4",
-          "poster": "media/case-04/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-04/pika6.mp4",
-          "poster": "media/case-04/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-04/dense4.mp4",
-          "poster": "media/case-04/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-04/pdmd4.mp4",
-          "poster": "media/case-04/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-04/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-04/mi355x.webp",
+          "seconds": 25.41
         }
       }
     },
     {
       "id": "case-05",
       "title": "夏日高温饮料广告",
+      "original": "A tired walker on a shimmering hot street opens a chilled orange juice bottle and takes a sip. As it touches their lips, the faded pavement gives way to lush greenery and sparkling droplets. Finish on a crisp macro shot of condensation on the bottle, citrus slices tumbling past, warm-to-cool color transition.",
+      "prompt": "Facial Realism, dycm, integrated_multimodal_description: A tired walker sips chilled orange juice on a hot street, triggering a surreal transition to lush greenery and a final macro shot of the bottle.\nShared world & location layout: Location A: Shimmering hot urban street with faded pavement and warm haze. Location B: Lush green park clearing with sparkling water droplets and cool light. Location C: Clean studio background for macro product shot. Strictly forbid street props in B/C or greenery in A.\nEntity persistence & camera perspective lock: One tired walker in a plain white t-shirt and dark shorts. Consistent unlabeled clear plastic bottle with orange liquid. Third-person perspective, keeping the walker and bottle clearly visible in foreground/midground.\nVisual style & lighting: Shimmering hot warm-to-cool color transition. High contrast between the hazy hot street and the crisp, vibrant cool greenery.\nText & label hygiene: Unlabeled clean surfaces. The bottle must be completely blank with no text, logos, or labels. No readable signage on the street or in the park.\n\n[Shot 1 | 00:00.000–00:03.750 | Opening Shot (3.75s) | Location: Location A]\nOpening frame anchor: Medium shot at eye level, showing the tired walker in a white t-shirt walking toward the camera on a shimmering hot street.\nCamera & action: Slow push-in, keeping the walker centered in the foreground. The walker wipes sweat from their forehead, unscrews the cap of a blank orange juice bottle, and brings it to their lips.\nPhysical grounding & stability: Firm weight transfer on the faded pavement, clear contact shadows under the walker's feet, and a tight grip on the bottle cap with visible finger tension.\n\n[Shot 2 | 00:03.750–00:07.500 | Match-on-Action Cut (3.75s) | Location: Location B]\nAt 00:03.750, smooth match-on-action continuity cut: Clean transition from Location A to Location B, preserving the walker's identity, wardrobe, and the exact action of taking a sip. The bottle remains the same blank clear plastic container.\nOpening frame anchor: Medium shot at eye level, the walker now standing in a lush green park clearing, holding the same blank bottle to their lips.\nCamera & action: Static camera, maintaining the same 180-degree side as S1, with two shared landmarks (a large oak tree and a stone bench) visible in the background. As the walker takes a sip, the hot street environment dissolves into lush greenery, and sparkling water droplets begin to float around them.\nPhysical grounding & stability: The walker's feet remain firmly planted on the grass, with clear contact shadows, and the bottle is held steadily with a relaxed but secure grip.\n\n[Shot 3 | 00:07.500–00:11.250 | Match-on-Action Cut (3.75s) | Location: Location B]\nAt 00:07.500, smooth match-on-action continuity cut: Stays in Location B, preserving the same lush greenery and floating droplets. The walker's hand and the blank bottle remain consistent in appearance and position.\nOpening frame anchor: Close-up at chest level, focusing on the walker's hand holding the blank bottle, with lush greenery and floating droplets in the background.\nCamera & action: Slow orbit around the bottle, keeping the walker's hand and the bottle in sharp focus. Citrus slices tumble past the bottle, and the walker lowers it slightly, revealing a refreshed expression.\nPhysical grounding & stability: The hand grip on the bottle is anatomically correct, with visible knuckles and a steady hold, while the citrus slices follow natural gravity and air resistance as they tumble.\n\n[Shot 4 | 00:11.250–00:15.000 | Match-on-Action Cut (3.75s) | Location: Location C]\nAt 00:11.250, smooth match-on-action continuity cut: Clean transition to Location C, carrying the exact same blank bottle identity. The studio background is strictly clean, with no street or park props bleeding in.\nOpening frame anchor: Extreme close-up macro shot of the blank bottle, with condensation droplets on its surface and a clean studio background.\nCamera & action: Static macro lens, focusing tightly on the bottle's surface and the condensation. Condensation droplets slide down the bottle, and a final citrus slice tumbles past, completing the warm-to-cool color transition.\nPhysical grounding & stability: Crisp, clean reflections on the bottle's surface, with realistic condensation droplets following gravity as they slide down, and the citrus slice tumbling with natural physics.\n\nNegative & anti-artifact rules: No gibberish text, no floating limbs, no duplicate walkers, no sudden disappearance of the bottle.\nContinuity discipline: Keep every shot <= 4.0s with consistent subject identity, legible mid/near character scale, strict separation between distinct locations (no cross-location prop leakage), zero sudden character disappearance, and solid physical grounding.\n\noverall_soundscape: 0-3.75s: Hot ambient street hum, heavy footsteps, and the sharp pop of a bottle cap. 3.75-7.5s: A refreshing gulp, followed by a sudden shift to lush forest birdsong and gentle water droplet sounds. 7.5-11.25s: Crisp citrus slicing sounds and a soft, cool breeze. 11.25-15.0s: A final, satisfying 'glug' of liquid and a subtle, refreshing chime.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-05/base50.mp4",
-          "poster": "media/case-05/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-05/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-05/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-05/turbo8.mp4",
-          "poster": "media/case-05/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-05/h200.mp4",
+          "poster": "media/fg03-strict-15/case-05/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-05/pdd8.mp4",
-          "poster": "media/case-05/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-05/pika6.mp4",
-          "poster": "media/case-05/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-05/dense4.mp4",
-          "poster": "media/case-05/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-05/pdmd4.mp4",
-          "poster": "media/case-05/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-05/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-05/mi355x.webp",
+          "seconds": 25.778
         }
       }
     },
     {
       "id": "case-06",
       "title": "金毛犬生活方式短片",
+      "original": "A golden retriever follows its owner through three quick, warm morning moments. It waits in a bright kitchen, bounds after a tennis ball in a sunny park, then settles beside its owner for a gentle ear scratch on the sofa. Keep the dog's markings consistent. Natural fur motion and soft room and park sounds.",
+      "prompt": "Facial Realism, dycm, integrated_multimodal_description: A golden retriever with consistent cream markings follows its owner through a bright kitchen, a sunny park, and a cozy living room sofa. The sequence captures warm morning lifestyle moments with natural fur motion and soft ambient sounds.\nShared world & location layout: Location A: Bright modern kitchen with white cabinets, wooden floor, and a window letting in warm morning light. Location B: Sunny green park with grass, trees, and a clear blue sky. Location C: Cozy living room with a beige sofa, soft rug, and warm lamp light. No props bleed between locations.\nEntity persistence & camera perspective lock: One golden retriever with consistent cream markings and one owner in casual clothes. Camera stays at eye-level or slightly low for the dog, maintaining third-person perspective. The dog remains clearly visible in the foreground or near-midground in every shot.\nVisual style & lighting: Warm, natural morning lighting with soft shadows. High-key brightness in the kitchen and park, cozy warmth in the living room. Natural color grading with no heavy filters.\nText & label hygiene: All surfaces are unlabeled and clean. No readable text, logos, or signage appear in any frame.\n\n[Shot 1 | 00:00.000–00:03.750 | Opening Shot (3.75s) | Location: Location A]\nOpening frame anchor: Medium shot at dog eye-level in the bright kitchen. The golden retriever stands on the wooden floor, facing the owner who is holding a tennis ball. White cabinets and a window are visible in the background.\nCamera & action: Static medium shot, slightly low angle to emphasize the dog's perspective. Shallow depth of field keeps the dog sharp while softly blurring the kitchen background. The golden retriever sits patiently, tail wagging gently, as the owner crouches down and tosses the tennis ball. The dog's ears perk up, and its eyes follow the ball's trajectory.\nPhysical grounding & stability: The dog's paws press firmly into the wooden floor, creating subtle contact shadows. The owner's hand grips the ball naturally, and the toss motion is smooth and realistic. Fur ripples slightly with the dog's movement, showing natural weight transfer as it prepares to chase the ball.\n\n[Shot 2 | 00:03.750–00:07.500 | Match-on-Action Cut (3.75s) | Location: Location B]\nAt 00:03.750, smooth match-on-action continuity cut: Clean transition from Location A to Location B. The dog's consistent cream markings and the owner's casual clothes are preserved. The action handoff is the tennis ball toss in S1 leading directly to the chase in S2.\nOpening frame anchor: Wide shot at ground level in the sunny park. The golden retriever is mid-stride, chasing the tennis ball across the grass. Trees and a clear blue sky form the background.\nCamera & action: Tracking shot following the dog from the side, keeping it centered in the frame. The camera moves smoothly with the dog's pace, maintaining a consistent distance. The golden retriever bounds energetically after the tennis ball, its legs pumping and fur flowing in the wind. The ball bounces lightly on the grass, and the dog adjusts its path to intercept it.\nPhysical grounding & stability: The dog's paws strike the grass with visible impact, kicking up small tufts of grass. The ball's bounce is realistic, with a slight squash and stretch effect. The dog's body leans forward, showing natural momentum and weight distribution as it accelerates.\n\n[Shot 3 | 00:07.500–00:11.250 | Match-on-Action Cut (3.75s) | Location: Location C]\nAt 00:07.500, smooth match-on-action continuity cut: Clean transition from Location B to Location C. The dog's consistent cream markings and the owner's casual clothes are preserved. The action handoff is the dog catching the ball in S2 leading to the calm settling on the sofa in S3.\nOpening frame anchor: Medium close-up at sofa level in the cozy living room. The golden retriever lies on the beige sofa, its head resting on the owner's lap. A soft rug and warm lamp light are visible in the background.\nCamera & action: Static medium close-up, focusing on the dog's face and the owner's hand. Shallow depth of field blurs the living room background, emphasizing the intimate moment. The owner gently scratches the dog's ear, and the dog tilts its head, closing its eyes in contentment. The dog's tail gives a slow, relaxed wag, and its fur ripples softly with each scratch.\nPhysical grounding & stability: The dog's body is relaxed, with its weight evenly distributed on the sofa cushions. The owner's fingers move naturally, applying gentle pressure to the dog's ear. The dog's head tilts smoothly, showing natural muscle relaxation and comfort.\n\n[Shot 4 | 00:11.250–00:15.000 | Match-on-Action Cut (3.75s) | Location: Location C]\nAt 00:11.250, smooth match-on-action continuity cut: Stays in Location C, preserving the 180-degree camera side and shared landmarks (sofa, rug, lamp). The action handoff is the continued ear scratch from S3, deepening into a more intimate close-up in S4.\nOpening frame anchor: Close-up at sofa level in the cozy living room. The golden retriever's face fills the frame, its eyes half-closed in bliss. The owner's hand continues to scratch its ear.\nCamera & action: Slow push-in close-up, gradually tightening the frame on the dog's face. The camera remains steady, capturing the subtle details of the dog's expression and fur texture. The dog sighs softly, its eyes closing completely as the owner's hand continues the gentle ear scratch. The dog's tail gives one final, slow wag, and its body relaxes further into the sofa.\nPhysical grounding & stability: The dog's facial muscles relax visibly, with its eyelids drooping naturally. The owner's fingers maintain a consistent, gentle rhythm. The dog's fur shows fine, individual strands moving subtly with its breathing, emphasizing the calm and peaceful atmosphere.\n\nNegative & anti-artifact rules: No flickering, no morphing, no extra limbs, no text artifacts, no inconsistent fur patterns, no sudden camera jumps.\nContinuity discipline: Keep every shot <= 4.0s with consistent subject identity, legible mid/near character scale, strict separation between distinct locations (no cross-location prop leakage), zero sudden character disappearance, and solid physical grounding.\n\noverall_soundscape: Soft kitchen clinks and gentle footsteps at 0-3.75s, bright park chirps and ball bounce at 3.75-7.5s, and quiet sofa rustle and soft breathing at 7.5-15s. Natural dynamic contrast with no abrupt volume spikes.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-06/base50.mp4",
-          "poster": "media/case-06/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-06/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-06/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-06/turbo8.mp4",
-          "poster": "media/case-06/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-06/h200.mp4",
+          "poster": "media/fg03-strict-15/case-06/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-06/pdd8.mp4",
-          "poster": "media/case-06/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-06/pika6.mp4",
-          "poster": "media/case-06/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-06/dense4.mp4",
-          "poster": "media/case-06/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-06/pdmd4.mp4",
-          "poster": "media/case-06/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-06/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-06/mi355x.webp",
+          "seconds": 25.731
         }
       }
     },
     {
       "id": "case-07",
       "title": "奢华香水广告",
+      "original": "An amber perfume bottle sits on a reflective black table as golden haze drifts behind it. Cut to a dark-haired woman in burnt-orange satin spraying perfume at her neck; linger on the mist. Return to the same bottle with an amber rim light and slow camera push. Elegant beauty campaign, restrained motion, no text.",
+      "prompt": "Facial Realism, integrated_multimodal_description: A luxury perfume commercial featuring a dark-haired woman in burnt-orange satin and a blank amber glass bottle. The sequence alternates between the woman spraying perfume and macro shots of the bottle on a reflective black table, maintaining a warm, elegant aesthetic with restrained motion.\nShared world & location layout: Location A: A minimalist studio space with a glossy black reflective table surface and a soft, warm golden background haze. Location B: A dark, intimate studio setting with deep shadows and a single warm key light illuminating the subject's face and neck. The amber perfume bottle is the only prop in Location A, while the woman is the sole subject in Location B.\nEntity persistence & camera perspective lock: The woman has dark hair, fair skin, and wears a burnt-orange satin dress. The perfume bottle is a clear amber glass cylinder with a gold cap and no labels. The camera maintains a consistent 3/4 profile or frontal angle for the woman and a low-angle macro perspective for the bottle, ensuring consistent lighting and color grading across all shots.\nVisual style & lighting: Cinematic 35mm film look with high contrast, warm amber and burnt-orange color palette, soft diffused lighting, and shallow depth of field to emphasize texture and elegance.\nText & label hygiene: Strictly no text, captions, logos, or brand names. The perfume bottle must be completely blank with no visible labels or etching.\n\n[Shot 1 | 00:00.000–00:03.750 | Opening Shot (3.75s) | Location: Location A]\nOpening frame anchor: Low-angle macro shot of the amber perfume bottle centered on the glossy black table, with a soft golden haze drifting in the background.\nCamera & action: Static low-angle macro shot, shallow depth of field focusing on the bottle's base and reflection. The amber perfume bottle sits stationary on the reflective black table as golden haze slowly drifts behind it, creating a warm, ethereal atmosphere.\nPhysical grounding & stability: The bottle rests firmly on the glossy black table, casting a sharp, symmetrical reflection. The golden haze moves slowly and smoothly in the background, adding depth without distracting from the bottle's presence.\n\n[Shot 2 | 00:03.750–00:07.500 | Match-on-Action Cut (3.75s) | Location: Location B]\nAt 00:03.750, smooth match-on-action continuity cut: Clean transition from the bottle on the table to the woman spraying it, maintaining the same warm lighting and color palette. The action handoff is the spraying motion, which connects the two shots seamlessly.\nOpening frame anchor: Medium close-up of the dark-haired woman in burnt-orange satin, positioned slightly off-center, with her neck and shoulder visible.\nCamera & action: Static medium close-up, shallow depth of field focusing on the woman's neck and the perfume spray. The woman raises the perfume bottle to her neck and sprays it, creating a fine mist that lingers in the air around her skin.\nPhysical grounding & stability: The woman's hand holds the bottle steadily, and the mist disperses naturally in the air, catching the warm light. Her skin appears smooth and hydrated, with the mist adding a subtle sheen.\n\n[Shot 3 | 00:07.500–00:11.250 | Match-on-Action Cut (3.75s) | Location: Location A]\nAt 00:07.500, smooth match-on-action continuity cut: Return to the bottle on the table, preserving the same location and lighting conditions. The action handoff is the slow camera push, which mirrors the lingering mist from the previous shot.\nOpening frame anchor: Low-angle macro shot of the amber perfume bottle, now with a subtle amber rim light highlighting its edges.\nCamera & action: Slow push-in low-angle macro shot, maintaining shallow depth of field. The camera slowly pushes in on the amber perfume bottle, emphasizing its shape and the warm rim light that outlines its edges.\nPhysical grounding & stability: The bottle remains stationary on the reflective table, with the amber rim light creating a glowing outline. The reflection on the table surface is crisp and undistorted, enhancing the bottle's elegance.\n\n[Shot 4 | 00:11.250–00:15.000 | Match-on-Action Cut (3.75s) | Location: Location B]\nAt 00:11.250, smooth match-on-action continuity cut: Final shot returns to the woman, maintaining the same location and lighting. The action handoff is her direct gaze, which provides a strong, memorable ending to the campaign.\nOpening frame anchor: Medium close-up of the woman, now with a slight smile, looking directly at the camera.\nCamera & action: Static medium close-up, shallow depth of field focusing on the woman's face and upper body. The woman looks directly at the camera with a subtle, confident smile, holding the perfume bottle in one hand.\nPhysical grounding & stability: The woman's posture is relaxed and elegant, with the perfume bottle held gently in her hand. Her expression is calm and inviting, conveying a sense of luxury and self-assurance.\n\nNegative & anti-artifact rules: No morphing of the woman's face or hands, no flickering of the mist, no distortion of the bottle's reflection, and no sudden changes in lighting intensity.\nContinuity discipline: Keep every shot <= 4.0s with consistent subject identity, legible mid/near character scale, strict separation between distinct locations (no cross-location prop leakage), zero sudden character disappearance, and solid physical grounding.\n\noverall_soundscape: A soft, warm ambient hum with a gentle, rhythmic pulse that matches the slow camera movements. The sound of the perfume spray is crisp and distinct, followed by a subtle, airy whoosh as the mist settles. The audio remains low and soothing, with no harsh transients or loud peaks.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-07/base50.mp4",
-          "poster": "media/case-07/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-07/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-07/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-07/turbo8.mp4",
-          "poster": "media/case-07/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-07/h200.mp4",
+          "poster": "media/fg03-strict-15/case-07/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-07/pdd8.mp4",
-          "poster": "media/case-07/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-07/pika6.mp4",
-          "poster": "media/case-07/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-07/dense4.mp4",
-          "poster": "media/case-07/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-07/pdmd4.mp4",
-          "poster": "media/case-07/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-07/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-07/mi355x.webp",
+          "seconds": 25.674
         }
       }
     },
     {
       "id": "case-08",
       "title": "水彩高定时装一镜到底",
+      "original": "One uninterrupted camera move follows a water droplet into wet blue and coral watercolor. The pigment rises as a silk ribbon and wraps into the hem of a couture dress worn by a model walking through a paper gallery. Paper folds subtly to the beat. End in an overhead view of the dress and paint on textured paper.",
+      "prompt": "integrated_multimodal_description: A water droplet morphs into a silk ribbon that wraps a couture dress hem as a model walks through a paper gallery, ending in an overhead view of the textured paper and paint.\nShared world & location layout: A minimalist gallery space with white paper walls and floor, featuring subtle geometric folds that ripple gently. The lighting is soft and diffused, highlighting the wet watercolor textures in blue and coral.\nEntity persistence & camera perspective lock: One female model in a flowing white couture dress remains continuously visible in the near-midground. The camera maintains a single continuous tracking shot, starting at eye level and smoothly tilting up to an overhead position by the end, never cutting or teleporting.\nVisual style & lighting: Artistic watercolor aesthetic with vibrant blue and coral pigments blending into silk textures. Soft studio lighting creates clean reflections on the wet paint and subtle shadows on the paper folds.\nText & label hygiene: All surfaces are unlabeled and clean; no text, logos, or signage appear on the dress, walls, or floor.\n\n[Single Continuous Unbroken Shot | 00:00.000–00:15.000 | Location: paper_gallery]\nOpening frame anchor: Eye-level close-up of a single water droplet falling onto a white paper surface, with blue and coral watercolor pigments beginning to spread.\nContinuous unbroken camera & action progression: From 0.0s to 3.8s, Smooth push-in from a medium shot to a close-up, focusing on the droplet's impact and initial pigment spread. The water droplet hits the paper, creating a ripple effect as blue and coral pigments start to bloom outward. From 3.8s to 7.5s, seamlessly continuing the exact same unbroken camera move (The camera continues its smooth side-tracking motion, seamlessly following the model's forward movement without any cuts or jumps.) Continuous tracking shot following the model from the side, maintaining a consistent distance and height. The pigment transforms into a flowing silk ribbon that elegantly wraps around the hem of the couture dress as the model walks. From 7.5s to 11.2s, seamlessly continuing the exact same unbroken camera move (The camera smoothly tilts upward while maintaining its tracking motion, transitioning from a side view to a higher angle without any abrupt changes.) Slight tilt up begins as the camera continues to track the model, gradually shifting perspective toward an overhead angle. The model continues walking, and the paper walls around her gently fold and unfold in rhythm, enhancing the dynamic feel of the scene. From 11.2s to 15.0s, seamlessly continuing the exact same unbroken camera move (The camera completes its smooth tilt to a fully overhead position, ending the continuous take with a stable, clear view of the final composition.) Locked overhead shot, providing a clear top-down view of the dress, paint, and paper texture. The model stands still, allowing the full view of the dress and the intricate watercolor patterns on the paper to be appreciated.\nPhysical grounding & motion stability throughout take: Firm contact shadow under the droplet, realistic liquid surface tension, and gradual pigment diffusion into the paper fibers. Smooth fabric movement with realistic weight and flow, subtle paper folds rippling in sync with the model's steps. Realistic paper texture with visible creases and folds, smooth movement of the model's dress, and consistent lighting across the scene. Static pose with firm weight distribution, detailed paper texture with visible paint strokes, and soft shadows cast by the dress.\n\nNegative & anti-artifact rules: No hard cuts, no jump cuts, no sudden perspective changes, no gibberish text, no floating limbs, no disappearing model, no abrupt camera teleports.\nContinuity discipline: Strictly ONE uninterrupted continuous take from 00:00.000 to 00:15.000 with ZERO hard cuts, ZERO jump cuts, ZERO perspective teleports, ZERO disappearing subjects, and steady physical grounding throughout.\n\noverall_soundscape: Soft ambient room tone with gentle paper rustling and subtle rhythmic beats that sync with the paper folds. A faint water droplet sound transitions into a smooth silk swish as the ribbon forms.\n\nnon_diegetic_music: Minimalist ambient electronic beat with soft percussive accents matching the paper fold rhythm.",
       "videos": {
-        "base50": {
-          "src": "media/case-08/base50.mp4",
-          "poster": "media/case-08/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-08/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-08/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-08/turbo8.mp4",
-          "poster": "media/case-08/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-08/h200.mp4",
+          "poster": "media/fg03-strict-15/case-08/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-08/pdd8.mp4",
-          "poster": "media/case-08/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-08/pika6.mp4",
-          "poster": "media/case-08/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-08/dense4.mp4",
-          "poster": "media/case-08/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-08/pdmd4.mp4",
-          "poster": "media/case-08/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-08/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-08/mi355x.webp",
+          "seconds": 25.604
         }
       }
     },
     {
       "id": "case-09",
       "title": "A-B-C-D 识字动画",
+      "original": "Bright educational 3D animation on a clean pastel stage. Four clear beats: letter A turns into an apple, B rolls into a ball, C curls into a cat, D unfolds into a dog. A warm voice says each letter and word as its matching object takes shape. Keep each capital letter legible, with one object on screen at a time.",
+      "prompt": "integrated_multimodal_description: A bright pastel 3D educational animation featuring four sequential beats where capital letters transform into corresponding objects on a clean, static stage.\nShared world & location layout: A minimalist, bright pastel 3D stage with a soft cream floor and pale blue background. The camera is locked in a steady, centered medium shot with no movement.\nEntity persistence & camera perspective lock: One single 3D object exists on the stage at any time. The camera remains fixed at a 3/4 frontal angle, keeping the subject large and centered to prevent scale drift or vanishing.\nVisual style & lighting: Clean, high-key studio lighting with soft, even shadows. Colors are vibrant and saturated (red apple, blue ball, orange cat, brown dog) against a neutral pastel backdrop.\nText & label hygiene: Only the specific capital letters A, B, C, D and their corresponding words appear as crisp 3D typography. No watermarks, captions, or extra text are present.\n\n[Beat 1 | 00:00.000–00:03.750 | Stage Beat 1 (3.75s) | Stage: stage]\nOpening frame anchor: Medium shot of a clean pastel stage. A large, crisp 3D capital letter 'A' stands centered on the cream floor.\nCamera & action: Locked static medium shot, centered composition, eye-level with the letter. The letter 'A' smoothly morphs into a shiny red apple. The apple settles firmly on the floor, casting a soft contact shadow.\nPhysical grounding & stability: The apple has a rigid, spherical geometry with a firm contact shadow on the floor, ensuring it does not float or sink into the ground.\n\n[Beat 2 | 00:03.750–00:07.500 | Stage Beat 2 (3.75s) | Stage: stage]\nAt 00:03.750, clean stage transition: The apple fades out before the letter 'B' enters, ensuring only one object is visible at a time.\nOpening frame anchor: The red apple fades out completely. A large, crisp 3D capital letter 'B' appears centered on the stage.\nCamera & action: Locked static medium shot, centered composition, eye-level with the letter. The letter 'B' rolls and transforms into a glossy blue ball. The ball bounces once gently and comes to rest in the center.\nPhysical grounding & stability: The ball exhibits smooth rolling physics with a consistent contact shadow, maintaining a stable position without jitter or floating.\n\n[Beat 3 | 00:07.500–00:11.250 | Stage Beat 3 (3.75s) | Stage: stage]\nAt 00:07.500, clean stage transition: The ball fades out before the letter 'C' enters, maintaining strict one-object exclusivity on the stage.\nOpening frame anchor: The blue ball fades out completely. A large, crisp 3D capital letter 'C' appears centered on the stage.\nCamera & action: Locked static medium shot, centered composition, eye-level with the letter. The letter 'C' curls and unfolds into a cute orange cat. The cat sits upright, looking forward, with its tail resting on the floor.\nPhysical grounding & stability: The cat has a solid, seated posture with paws firmly planted on the floor, creating a stable base and clear contact shadows.\n\n[Beat 4 | 00:11.250–00:15.000 | Stage Beat 4 (3.75s) | Stage: stage]\nAt 00:11.250, clean stage transition: The cat fades out before the letter 'D' enters, ensuring the final object appears cleanly and holds steady until 15.0s.\nOpening frame anchor: The orange cat fades out completely. A large, crisp 3D capital letter 'D' appears centered on the stage.\nCamera & action: Locked static medium shot, centered composition, eye-level with the letter. The letter 'D' unfolds into a friendly brown dog. The dog stands on all fours, wags its tail, and holds a steady pose until the end.\nPhysical grounding & stability: The dog stands with all four paws firmly on the floor, showing clear weight distribution and contact shadows to prevent any floating or morphing artifacts.\n\nNegative & anti-artifact rules: No morphing artifacts, no flickering letters, no overlapping objects. Each transformation is smooth and complete before the next beat begins.\nStage beat discipline: Keep the locked camera and clean stage steady across all beats, executing every beat cleanly in its assigned time window with crisp legible shapes/typography and zero leftover clutter from previous beats.\n\noverall_soundscape: A warm, clear voiceover pronounces each letter and word in sync with the visual transformation. Soft, pleasant chime sounds accompany each object's appearance, set against a quiet, clean room tone.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-09/base50.mp4",
-          "poster": "media/case-09/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-09/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-09/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-09/turbo8.mp4",
-          "poster": "media/case-09/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-09/h200.mp4",
+          "poster": "media/fg03-strict-15/case-09/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-09/pdd8.mp4",
-          "poster": "media/case-09/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-09/pika6.mp4",
-          "poster": "media/case-09/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-09/dense4.mp4",
-          "poster": "media/case-09/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-09/pdmd4.mp4",
-          "poster": "media/case-09/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-09/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-09/mi355x.webp",
+          "seconds": 25.697
         }
       }
     },
     {
       "id": "case-10",
       "title": "动态引语排版",
+      "original": "Animated typography with three short phrases in order: START SMALL, KEEP GOING, FINISH STRONG. The first appears gently in darkness, the second rises into a warm sunrise gradient, and the last lands firmly inside a clean editorial grid. A percussive accent accompanies the final stop. Hold the last phrase steady and readable.",
+      "prompt": "integrated_multimodal_description: Sequential kinetic typography beats on a clean stage. Each phrase appears, holds, and clears before the next enters.\nShared world & location layout: Minimalist digital canvas with a centered focal area. Background transitions from deep black to warm sunrise gradient to clean white editorial grid.\nEntity persistence & camera perspective lock: Lock a single centered text block per beat. Consistent bold sans-serif font, uniform brightness, and fixed frontal camera perspective.\nVisual style & lighting: High-contrast kinetic typography. Beat 1 is dark and gentle; Beat 2 uses a warm sunrise gradient; Beat 3 features a crisp white editorial grid.\nText & label hygiene: exact_requested_text_only\n\n[Beat 1 | 00:00.000–00:05.000 | Stage Beat 1 (5.00s) | Stage: stage_darkness]\nOpening frame anchor: Centered view of a deep black void with no visible objects.\nCamera & action: Static frontal medium shot focused on the center of the frame. The phrase START SMALL fades in gently at the center, holds steady, then fades out completely.\nPhysical grounding & stability: Crisp clean letterforms with smooth zero-flicker motion against a uniform dark background.\n\n[Beat 2 | 00:05.000–00:10.000 | Stage Beat 2 (5.00s) | Stage: stage_sunrise]\nAt 00:05.000, clean stage transition: The dark background transitions to a warm sunrise gradient as the first phrase fades out completely.\nOpening frame anchor: Centered view of a warm sunrise gradient background with no visible text.\nCamera & action: Static frontal medium shot focused on the center of the frame. The previous phrase has cleared. The phrase KEEP GOING rises into the warm gradient, holds steady, then fades out.\nPhysical grounding & stability: Crisp clean letterforms with smooth zero-flicker motion against a warm gradient background.\n\n[Beat 3 | 00:10.000–00:15.000 | Stage Beat 3 (5.00s) | Stage: stage_grid]\nAt 00:10.000, clean stage transition: The warm gradient background transitions to a clean white editorial grid as the second phrase fades out completely.\nOpening frame anchor: Centered view of a clean white editorial grid background with no visible text.\nCamera & action: Static frontal medium shot focused on the center of the frame. The previous phrase has cleared. The phrase FINISH STRONG lands firmly inside the grid and holds steady until 15.0s.\nPhysical grounding & stability: Crisp clean letterforms with smooth zero-flicker motion aligned to the clean editorial grid lines.\n\nNegative & anti-artifact rules: No extra micro-text, watermarks, or creased-paper clutter. No uneven per-letter flicker or visual noise.\nStage beat discipline: Keep the locked camera and clean stage steady across all beats, executing every beat cleanly in its assigned time window with crisp legible shapes/typography and zero leftover clutter from previous beats.\n\noverall_soundscape: A soft low-frequency hum fades in during the first beat. A rising warm ambient swell accompanies the second beat. A sharp percussive accent punctuates the final stop in the third beat.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-10/base50.mp4",
-          "poster": "media/case-10/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-10/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-10/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-10/turbo8.mp4",
-          "poster": "media/case-10/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-10/h200.mp4",
+          "poster": "media/fg03-strict-15/case-10/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-10/pdd8.mp4",
-          "poster": "media/case-10/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-10/pika6.mp4",
-          "poster": "media/case-10/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-10/dense4.mp4",
-          "poster": "media/case-10/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-10/pdmd4.mp4",
-          "poster": "media/case-10/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-10/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-10/mi355x.webp",
+          "seconds": 19.111
         }
       }
     },
     {
       "id": "case-11",
       "title": "Hyperpop 节拍网格舞蹈",
+      "original": "A single street dancer performs a short hyperpop routine in a violet and cyan studio grid. Kick drums fold floor tiles, snares split the grid and a bass hit stretches the room. Ghost images are delayed silhouettes of the same dancer. Clear foot placement and sharply timed moves, no cuts.",
+      "prompt": "integrated_multimodal_description: A single street dancer executes a hyperpop routine in a violet and cyan studio grid. Ghost silhouettes trail the dancer as floor tiles fold and the room stretches with bass hits.\nShared world & location layout: Infinite violet and cyan neon grid studio with reflective black floor tiles. No walls, doors, or readable text. Clean unmarked surfaces.\nEntity persistence & camera perspective lock: One street dancer in black streetwear remains the sole hero subject at mid-scale 3/4 view. Camera maintains a continuous low-angle orbit around the dancer without teleporting or cutting.\nVisual style & lighting: High-contrast neon violet and cyan lighting with sharp geometric reflections. Hyperpop aesthetic with clean, crisp VFX edges and no atmospheric haze.\nText & label hygiene: All surfaces are unlabeled and blank. No brand logos, signage, or gibberish text appears on the dancer's clothing or the grid floor.\n\n[Single Continuous Unbroken Shot | 00:00.000–00:15.000 | Location: grid_studio]\nOpening frame anchor: Low-angle wide shot of the dancer centered in the violet-cyan grid, feet planted firmly on reflective black tiles.\nContinuous unbroken camera & action progression: From 0.0s to 3.8s, Smooth low-angle orbit begins moving clockwise around the dancer, keeping them at mid-scale 3/4 view. Dancer executes a sharp foot placement move as the first kick drum folds the floor tiles beneath their feet. From 3.8s to 7.5s, seamlessly continuing the exact same unbroken camera move (Smooth continuous low-angle orbit motion carries directly from the end frame of B1 with zero abrupt transitions or jumps.) Unbroken low-angle orbit continues seamlessly, maintaining the same mid-scale 3/4 framing of the dancer. Dancer performs a snare-split move as the grid lines fracture and reassemble around their body. Ghost silhouettes appear as delayed trails behind the dancer. From 7.5s to 11.2s, seamlessly continuing the exact same unbroken camera move (Smooth continuous low-angle orbit motion carries directly from the end frame of B2 with zero abrupt transitions or jumps.) Unbroken low-angle orbit continues smoothly, maintaining consistent distance and height around the dancer. Dancer executes a bass-hit stretch move as the room geometry expands outward. Ghost silhouettes multiply slightly with the delayed effect. From 11.2s to 15.0s, seamlessly continuing the exact same unbroken camera move (Smooth continuous low-angle orbit motion carries directly from the end frame of B3, completing the full circle with zero abrupt transitions or jumps.) Unbroken low-angle orbit completes its full circle, returning to the initial framing position without any cut or jump. Dancer lands a final sharply timed move as the last bass hit settles the room geometry. Ghost silhouettes fade out cleanly.\nPhysical grounding & motion stability throughout take: Firm weight transfer on both feet with clear contact shadows on the reflective grid tiles. No floating limbs or morphing joints. Clean geometric reflections on the floor surface. Clear foot placement with firm contact shadows on the grid tiles. Ghost silhouettes maintain consistent opacity and position relative to the dancer's motion. No limb duplication or morphing. Firm weight transfer during the stretch move with clear contact shadows. Room expansion maintains rigid symmetric geometry with clean reflections. No vanishing or morphing of the dancer or grid elements. Firm final foot placement with clear contact shadows on the reflective grid tiles. Clean geometric reflections stabilize as the room settles. No lingering morphing or artifact residue.\n\nNegative & anti-artifact rules: No hard cuts, no jump cuts, no sudden camera teleports. No morphing limbs, no disappearing dancer, no duplicate subjects. No visual words in audio description.\nContinuity discipline: Strictly ONE uninterrupted continuous take from 00:00.000 to 00:15.000 with ZERO hard cuts, ZERO jump cuts, ZERO perspective teleports, ZERO disappearing subjects, and steady physical grounding throughout.\n\noverall_soundscape: Punchy hyperpop kick drums hit at 0s, 3.75s, 7.5s, and 11.25s with sharp snare splits between beats. Deep bass hits stretch the room acoustically at each downbeat, creating clear dynamic contrast and crisp Foley transients.\n\nnon_diegetic_music: Hyperpop electronic beat with punchy kick drums, sharp snares, and deep bass hits.",
       "videos": {
-        "base50": {
-          "src": "media/case-11/base50.mp4",
-          "poster": "media/case-11/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-11/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-11/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-11/turbo8.mp4",
-          "poster": "media/case-11/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-11/h200.mp4",
+          "poster": "media/fg03-strict-15/case-11/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-11/pdd8.mp4",
-          "poster": "media/case-11/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-11/pika6.mp4",
-          "poster": "media/case-11/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-11/dense4.mp4",
-          "poster": "media/case-11/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-11/pdmd4.mp4",
-          "poster": "media/case-11/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-11/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-11/mi355x.webp",
+          "seconds": 25.015
         }
       }
     },
     {
       "id": "case-12",
       "title": "厨房里的发光生物",
+      "original": "A handheld phone camera creeps toward a kitchen table at night and discovers a tiny softly glowing creature beside a mug. The focus hunts briefly as it raises its head and makes a quiet chirp. Natural dim exposure, slight hand shake, fabric rustle, water drips and room tone. Keep the creature calm and curious.",
+      "prompt": "Facial Realism, dycm, integrated_multimodal_description: A handheld phone camera slowly pushes toward a dim kitchen table where a tiny, softly glowing creature sits beside a blank ceramic mug. The creature remains calm and curious, raising its head once to chirp as the focus hunts briefly.\nShared world & location layout: A dark, quiet kitchen at night with a wooden table in the center. A blank white ceramic mug sits on the right side of the table. The tiny glowing creature is positioned to the left of the mug, resting on the wood surface.\nEntity persistence & camera perspective lock: One continuous handheld phone camera perspective moving forward. The tiny glowing creature (soft blue-white bioluminescence, small rounded body) and the blank white mug remain fixed on the table. No other characters or objects move.\nVisual style & lighting: Natural dim exposure with slight hand shake, mimicking a realistic night-time phone recording. The primary light source is the creature's soft glow, casting faint highlights on the mug and table surface. Moody, intimate, and slightly grainy aesthetic.\nText & label hygiene: The ceramic mug is completely blank with no logos or text. The table surface is clean wood grain without any printed labels or signage. All surfaces are unlabeled and clean.\n\n[Beat 1 | 00:00.000–00:03.750 | Continuous Single-Take Opening (3.75s) | Location: kitchen_table]\nOpening frame anchor: Medium shot from a low angle, handheld phone view showing the edge of the wooden kitchen table in the foreground. The scene is dimly lit, with the table surface occupying the lower half of the frame.\nCamera & action: Handheld phone camera slowly creeps forward toward the center of the table. Slight natural hand shake is visible. The focus is initially soft, hunting for the subject. The camera moves steadily closer to the table surface. The blank white mug becomes more distinct on the right side of the frame. The tiny glowing creature is just becoming visible to the left of the mug.\nPhysical grounding & stability: The camera movement simulates a person walking slowly forward, with subtle vertical bobbing consistent with handheld footage. The table surface is stable and rigid under the implied weight of the objects on it.\n\n[Beat 2 | 00:03.750–00:07.500 | Unbroken Continuous Camera Move — NO CUT (3.75s) | Location: kitchen_table]\nAt 00:03.750, seamless unbroken camera continuation (zero cut, zero jump): Smooth continuous push-in from the previous medium shot, maintaining the same low angle and handheld shake pattern without any cut or jump.\nOpening frame anchor: Close-up of the table surface, with the blank white mug clearly visible on the right and the tiny glowing creature on the left. The camera is now very close to the table level.\nCamera & action: The camera continues its slow forward push, now focusing more tightly on the area between the mug and the creature. The focus hunts briefly, sharpening on the creature's form. The tiny glowing creature remains still but alert. Its soft blue-white glow illuminates the immediate wood grain. The camera's focus adjusts, bringing the creature's small features into clearer view.\nPhysical grounding & stability: The creature is firmly resting on the table surface, with no movement other than a subtle shift in its posture. The mug remains stationary, casting a faint shadow from the creature's glow.\n\n[Beat 3 | 00:07.500–00:11.250 | Unbroken Continuous Camera Move — NO CUT (3.75s) | Location: kitchen_table]\nAt 00:07.500, seamless unbroken camera continuation (zero cut, zero jump): Holds the close-up framing from the previous beat, with only minor adjustments to track the creature's head movement, maintaining the unbroken take.\nOpening frame anchor: Extreme close-up of the tiny glowing creature beside the base of the blank white mug. The creature's head is initially lowered.\nCamera & action: The camera holds steady at this close distance, with minimal movement. The focus is locked on the creature, capturing its delicate details and the soft glow emanating from its body. The creature slowly raises its head, looking curiously toward the camera. Its eyes (if visible) reflect the ambient light. The movement is gentle and calm, showing no fear.\nPhysical grounding & stability: The creature's head movement is smooth and controlled, with its body remaining grounded on the table. The glow intensifies slightly as it raises its head, casting a brighter light on the nearby mug base.\n\n[Beat 4 | 00:11.250–00:15.000 | Unbroken Continuous Camera Move — NO CUT (3.75s) | Location: kitchen_table]\nAt 00:11.250, seamless unbroken camera continuation (zero cut, zero jump): Maintains the close-up framing and steady handheld position from the previous beat, ending the take with the creature in a calm state.\nOpening frame anchor: Close-up of the creature with its head raised, facing the camera. The blank white mug is partially visible in the background on the right.\nCamera & action: The camera remains steady, capturing the creature's final pose. The focus is sharp on the creature, with the background slightly blurred due to the shallow depth of field. The creature makes a quiet, high-pitched chirp. It then lowers its head slightly, returning to a calm, resting position. The glow softens back to its initial intensity.\nPhysical grounding & stability: The creature's head lowers smoothly, settling back onto the table surface. The chirp is the only audible action, followed by a return to the quiet room tone. The mug remains untouched and stationary.\n\nNegative & anti-artifact rules: No sudden cuts or jump cuts. The camera motion must be smooth and continuous. The creature must not disappear, duplicate, or change size. Avoid over-exposed highlights; keep the glow soft and natural. No digital artifacts or flickering.\nContinuity discipline: Strictly ONE uninterrupted continuous take from 00:00.000 to 00:15.000 with ZERO hard cuts, ZERO jump cuts, ZERO perspective teleports, ZERO disappearing subjects, and steady physical grounding throughout.\n\noverall_soundscape: Starts with low room tone and faint fabric rustle as the camera moves. A single quiet water drip echoes from the background. As the creature raises its head, a soft, high-pitched chirp is heard, followed by a brief moment of silence before the room tone returns.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-12/base50.mp4",
-          "poster": "media/case-12/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-12/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-12/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-12/turbo8.mp4",
-          "poster": "media/case-12/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-12/h200.mp4",
+          "poster": "media/fg03-strict-15/case-12/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-12/pdd8.mp4",
-          "poster": "media/case-12/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-12/pika6.mp4",
-          "poster": "media/case-12/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-12/dense4.mp4",
-          "poster": "media/case-12/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-12/pdmd4.mp4",
-          "poster": "media/case-12/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-12/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-12/mi355x.webp",
+          "seconds": 25.943
         }
       }
     },
     {
       "id": "case-13",
       "title": "超现实洗衣房一镜到底",
+      "original": "In a realistic laundry room, one continuous push-in reveals an ocean wave tumbling inside the circular washer window. A deep rumble swells as someone opens the door. The sound stops instantly and an ordinary wet shirt drops onto the floor. The ocean stays inside the drum. Dry comic timing, no cut.",
+      "prompt": "integrated_multimodal_description: A surreal laundry room scene where a realistic front-loading washer contains a churning ocean wave. A person opens the door, causing the sound to cut and a wet shirt to drop, while the ocean remains trapped inside.\nShared world & location layout: A clean, modern laundry room with white tiled walls and a single stainless-steel front-loading washing machine centered in the frame. The floor is light gray tile with subtle reflections.\nEntity persistence & camera perspective lock: One continuous camera perspective starting at mid-distance and slowly pushing in. The washing machine remains the central hero object. A human hand/arm enters from the right to open the door; no full body is shown to maintain focus on the machine. The ocean inside the drum is persistent and does not spill out.\nVisual style & lighting: Realistic cinematic lighting with soft, even illumination typical of a domestic interior. High contrast between the mundane room and the vibrant, deep blue ocean inside the glass door. Sharp focus on the washer drum.\nText & label hygiene: All surfaces are unlabeled and clean. No brand logos, text, or numbers on the washing machine, walls, or shirt. The shirt is plain white with no prints.\n\n[Single Continuous Unbroken Shot | 00:00.000–00:15.000 | Location: laundry_room]\nOpening frame anchor: Medium shot of the front-loading washer centered in the frame, with a visible churning blue ocean wave inside the circular glass door. The room is brightly lit and empty of people.\nContinuous unbroken camera & action progression: From 0.0s to 3.8s, Slow, steady push-in toward the washer door, maintaining a straight-on angle. The frame tightens slightly on the glass window. The ocean wave inside the drum churns violently, creating white foam and splashes against the glass. The deep rumble of the waves begins to swell in volume. From 3.8s to 7.5s, seamlessly continuing the exact same unbroken camera move (Smooth continuation of the push-in motion from B1, now centered on the door handle area. No cut or jump; the camera glides forward seamlessly as the hand enters the frame.) Camera continues its slow push-in, now focusing more closely on the door mechanism and the approaching hand. The angle remains static relative to the machine's front face. A human hand enters from the right side of the frame, grasps the door handle, and begins to pull it open. The deep rumble of the ocean reaches its peak intensity just before the door starts to move. From 7.5s to 11.2s, seamlessly continuing the exact same unbroken camera move (The camera remains locked in its pushed-in position from B2, allowing the viewer to see the shirt drop without any movement. The transition is seamless, with no change in angle or distance.) Camera holds its position, slightly closer than before, framing the open door and the shirt inside. The focus shifts slightly to the shirt as it begins to drop. The sound of the ocean cuts instantly to silence. The wet white shirt slides down from the drum's interior and drops onto the tiled floor in front of the washer. The ocean inside the drum remains, churning gently but contained. From 11.2s to 15.0s, seamlessly continuing the exact same unbroken camera move (The camera remains completely static from B3, holding the final composition. No movement or adjustment occurs, ensuring the viewer's attention stays on the juxtaposition of the shirt and the ocean.) Camera holds steady, framing both the shirt on the floor and the ocean inside the drum. The composition emphasizes the contrast between the mundane shirt and the surreal ocean. The scene remains static for comic timing. The ocean continues to churn inside the drum, while the shirt lies motionless on the floor. No further action occurs, allowing the absurdity to settle.\nPhysical grounding & motion stability throughout take: The washer sits firmly on the tiled floor with a stable base. The water inside the drum moves with realistic fluid dynamics, respecting gravity and centrifugal force within the circular boundary. The glass door reflects the room's light subtly without distorting the view of the water. The hand grips the handle firmly with realistic finger placement. The door hinge mechanism is visible and moves smoothly as the door begins to swing outward. The water inside the drum reacts to the slight vibration of the door opening, with small ripples forming on the surface. The shirt falls with realistic weight and wet fabric dynamics, landing with a soft thud on the hard tile floor. The water inside the drum continues to move but does not spill out, maintaining the surreal containment. The door stays open, held by the hand which is now out of frame or just at the edge. The shirt remains flat on the floor, with slight dampness visible on the tiles around it. The ocean inside the drum maintains its churning motion, with waves lapping against the glass. The lighting remains consistent, highlighting the surreal nature of the scene without any changes.\n\nNegative & anti-artifact rules: No water leaking from the drum onto the floor. No distortion of the room's geometry. No flickering of the ocean animation. No sudden camera jumps or cuts. The hand must be anatomically correct and clearly attached to an arm entering the frame.\nContinuity discipline: Strictly ONE uninterrupted continuous take from 00:00.000 to 00:15.000 with ZERO hard cuts, ZERO jump cuts, ZERO perspective teleports, ZERO disappearing subjects, and steady physical grounding throughout.\n\noverall_soundscape: A deep, resonant ocean rumble and crashing waves fill the room, swelling in intensity. At 7.5 seconds, the sound cuts abruptly to total silence as the door opens. A short, wet thud is heard as the shirt hits the floor, followed by quiet ambient room tone.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-13/base50.mp4",
-          "poster": "media/case-13/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-13/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-13/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-13/turbo8.mp4",
-          "poster": "media/case-13/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-13/h200.mp4",
+          "poster": "media/fg03-strict-15/case-13/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-13/pdd8.mp4",
-          "poster": "media/case-13/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-13/pika6.mp4",
-          "poster": "media/case-13/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-13/dense4.mp4",
-          "poster": "media/case-13/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-13/pdmd4.mp4",
-          "poster": "media/case-13/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-13/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-13/mi355x.webp",
+          "seconds": 25.22
         }
       }
     },
     {
       "id": "case-14",
       "title": "Live House 吉他演出",
+      "original": "Close stage view of a guitarist singing on a small live-house stage. The left hand changes chords on the neck while the right hand strums regularly; the mouth keeps moving naturally in time with a short original vocal phrase. Warm spotlights cut through haze, a drum kit sits behind, the audience is blurred and claps on the beat.",
+      "prompt": "Facial Realism, dycm, integrated_multimodal_description: A continuous 15-second close-up of a male guitarist singing and playing an acoustic guitar on a small live-house stage. Warm spotlights cut through atmospheric haze, with a drum kit visible in the background and a blurred audience clapping in the foreground.\nShared world & location layout: Small intimate live-house stage with warm amber spotlights, atmospheric haze, a drum kit in the background, and a blurred audience in the foreground.\nEntity persistence & camera perspective lock: One male guitarist in a dark shirt remains the central subject throughout. The camera maintains a single continuous close-up perspective, focusing on his face, hands, and guitar neck without any cuts or perspective shifts.\nVisual style & lighting: Warm, moody live-house lighting with amber spotlights cutting through haze, creating a cozy and intimate atmosphere. The background is softly blurred to keep focus on the performer.\nText & label hygiene: No readable text, logos, or signage are present on the guitar, stage, or clothing. All surfaces remain clean and unlabeled.\n\n[Single Continuous Unbroken Shot | 00:00.000–00:15.000 | Location: live_house_stage]\nOpening frame anchor: Close-up of the guitarist's face and upper body, with the guitar neck and left hand clearly visible. The warm spotlight illuminates his face, and the haze is visible in the background.\nContinuous unbroken camera & action progression: From 0.0s to 3.8s, Static close-up shot focusing on the guitarist's face and hands. The camera is steady, capturing the details of his facial expressions and hand movements. The guitarist begins singing a short vocal phrase while his left hand changes chords on the guitar neck and his right hand strums regularly. His mouth moves naturally in time with the lyrics. From 3.8s to 7.5s, seamlessly continuing the exact same unbroken camera move (The camera remains locked in the same close-up position, with no movement or change in angle. The transition from B1 to B2 is seamless, with the guitarist's actions and the environment remaining continuous.) The camera continues its static close-up, maintaining the same framing as B1. There is no movement or change in perspective, ensuring a seamless transition from the previous beat. The guitarist continues singing the vocal phrase, with his left hand transitioning to a new chord and his right hand maintaining the strumming pattern. His facial expressions remain engaged and natural, reflecting the emotion of the song. From 7.5s to 11.2s, seamlessly continuing the exact same unbroken camera move (The camera remains in the same static close-up position, with no movement or change in perspective. The transition from B2 to B3 is smooth, with the guitarist's actions and the environment continuing seamlessly.) The camera maintains its static close-up framing, ensuring continuity with the previous beats. The focus remains sharp on the guitarist's face and hands, while the background stays softly blurred. The guitarist reaches the climax of the vocal phrase, with his left hand shifting to a more complex chord and his right hand strumming with increased intensity. His mouth opens wider as he sings, and his eyes convey the emotion of the performance. From 11.2s to 15.0s, seamlessly continuing the exact same unbroken camera move (The camera remains in the same static close-up position, with no movement or change in perspective. The transition from B3 to B4 is seamless, with the guitarist's actions and the environment continuing naturally to the end of the 15-second take.) The camera maintains its static close-up framing, ensuring continuity with the previous beats. The focus remains on the guitarist's face and hands, capturing the final moments of the vocal phrase. The guitarist concludes the vocal phrase, with his left hand returning to a simpler chord and his right hand strumming with a softer, more relaxed rhythm. His mouth closes as he finishes singing, and he takes a brief breath before the next part of the song.\nPhysical grounding & motion stability throughout take: The guitarist's left hand grips the guitar neck firmly, with fingers pressing down on the strings to change chords. His right hand strums the strings with a steady rhythm, and his feet are planted firmly on the stage floor, providing stability. The contact shadows under his feet and the guitar are visible, grounding him in the scene. The guitarist's left hand smoothly transitions to a new chord position, with fingers adjusting their grip on the strings. His right hand continues to strum with consistent rhythm, and his body sways slightly to the music, adding a natural dynamic to his performance. The contact shadows and weight distribution remain consistent, keeping him grounded on the stage. The guitarist's left hand presses down on the strings with more force to form the complex chord, and his right hand strums with a stronger, more dynamic motion. His body leans slightly forward, adding to the intensity of the performance. The contact shadows and weight transfer are more pronounced, reflecting the increased energy of the moment. The guitarist's left hand releases the complex chord and returns to a simpler position, with fingers relaxing on the strings. His right hand strums with a gentler motion, and his body relaxes slightly, indicating the end of the vocal phrase. The contact shadows and weight distribution return to a more neutral state, grounding him back into a calm posture.\n\nNegative & anti-artifact rules: Avoid any text hallucinations, ensure consistent hand anatomy on the guitar neck, and maintain natural mouth movements synchronized with the vocal phrase. No sudden camera jumps or perspective changes.\nContinuity discipline: Strictly ONE uninterrupted continuous take from 00:00.000 to 00:15.000 with ZERO hard cuts, ZERO jump cuts, ZERO perspective teleports, ZERO disappearing subjects, and steady physical grounding throughout.\n\noverall_soundscape: The soundscape features a clear acoustic guitar strumming rhythm, a short original vocal phrase sung by the guitarist, and the rhythmic clapping of the audience in the background. The audio is warm and intimate, matching the visual mood.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-14/base50.mp4",
-          "poster": "media/case-14/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-14/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-14/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-14/turbo8.mp4",
-          "poster": "media/case-14/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-14/h200.mp4",
+          "poster": "media/fg03-strict-15/case-14/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-14/pdd8.mp4",
-          "poster": "media/case-14/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-14/pika6.mp4",
-          "poster": "media/case-14/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-14/dense4.mp4",
-          "poster": "media/case-14/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-14/pdmd4.mp4",
-          "poster": "media/case-14/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-14/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-14/mi355x.webp",
+          "seconds": 25.271
         }
       }
     },
     {
       "id": "case-15",
       "title": "街头摄影师瞬间",
+      "original": "A street photographer spots an older person and a small dog outside a sunlit café. In one natural handheld shot they raise a compact camera, take a picture, turn its screen toward the viewer to show the same person and dog, then smile and continue walking. Include a shutter click and café street ambience.",
+      "prompt": "Facial Realism, dycm, integrated_multimodal_description: A continuous handheld third-person tracking shot follows a street photographer capturing an older person and a small dog outside a sunlit café, then showing the camera screen to the viewer before walking away.\nShared world & location layout: A bright, sunlit European-style street corner with a clean, unmarked café awning, a smooth stone sidewalk, and a plain white wall in the background. The older person in a beige coat and the small brown dog stand stationary at the mid-ground right.\nEntity persistence & camera perspective lock: One street photographer in a navy jacket and jeans remains the primary foreground subject, continuously visible from a third-person over-the-shoulder perspective. The older person in a beige coat and the small brown dog remain stationary at the mid-ground right throughout the entire 15-second take.\nVisual style & lighting: Naturalistic 35mm live-action cinematography with warm, bright midday sunlight casting soft, distinct shadows on the stone pavement. High color fidelity with clean, uncluttered surfaces and no visible text or logos.\nText & label hygiene: All café signage, awnings, and the photographer's clothing are completely blank and unmarked. The compact camera screen displays only the clear, untextured image of the older person and dog without any UI overlays or text.\n\n[Single Continuous Unbroken Shot | 00:00.000–00:15.000 | Location: sunlit_cafe_street]\nOpening frame anchor: Medium over-the-shoulder shot from behind the photographer's left shoulder, framing the older person and small dog at the mid-ground right under bright sunlight.\nContinuous unbroken camera & action progression: From 0.0s to 3.8s, Handheld third-person camera maintains a stable over-the-shoulder perspective, slowly pushing forward as the photographer raises their compact camera to eye level. The photographer spots the subjects, smoothly lifts the compact camera with both hands, and aims the lens directly at the older person and the small dog. From 3.8s to 7.5s, seamlessly continuing the exact same unbroken camera move (Smooth, unbroken forward push-in continuing directly from the previous beat's end frame, maintaining the exact over-the-shoulder angle and distance.) The handheld camera continues its smooth, unbroken forward push, maintaining the over-the-shoulder view of the photographer's raised camera and the stationary subjects. The photographer presses the shutter button, capturing the image, then begins to rotate the compact camera to turn its LCD screen toward the viewer. From 7.5s to 11.2s, seamlessly continuing the exact same unbroken camera move (Locked handheld position continuing directly from the previous beat's end frame, with zero sudden movement or teleportation, maintaining the same over-the-shoulder perspective.) The handheld camera holds its position, allowing the photographer to fully rotate the camera so the screen faces the viewer, revealing the captured image. The photographer completes the rotation of the compact camera, displaying the screen to the viewer, and breaks into a warm, genuine smile. From 11.2s to 15.0s, seamlessly continuing the exact same unbroken camera move (Smooth lateral tracking pan continuing directly from the previous beat's end frame, following the photographer's movement without any cuts or perspective jumps.) The handheld camera smoothly tracks laterally to the right, following the photographer as they lower the camera and begin walking away from the café. The photographer lowers the compact camera, turns their body, and continues walking down the sunlit street, moving out of the immediate café area.\nPhysical grounding & motion stability throughout take: Firm weight transfer on the photographer's feet as they step forward, with distinct contact shadows anchoring the subjects to the stone pavement under bright sunlight. Anatomical finger grip on the shutter button with a subtle mechanical press, while the photographer's stance remains grounded with firm contact shadows on the stone. Stable hand-holding of the camera with clear anatomical finger placement, and the photographer's weight remains firmly planted on the stone pavement with distinct shadows. Rhythmic, firm footsteps on the stone pavement with clear weight transfer and contact shadows, as the photographer walks steadily away from the stationary subjects.\n\nNegative & anti-artifact rules: No hard cuts, jump cuts, or perspective teleports. No morphing of the photographer's hands or the camera body. No floating limbs or disappearing subjects. No gibberish text on any surface.\nContinuity discipline: Strictly ONE uninterrupted continuous take from 00:00.000 to 00:15.000 with ZERO hard cuts, ZERO jump cuts, ZERO perspective teleports, ZERO disappearing subjects, and steady physical grounding throughout.\n\noverall_soundscape: Bright, natural street ambience with distant traffic hum and soft café chatter. A crisp, distinct mechanical shutter click punctuates the mid-section, followed by the rhythmic, steady sound of leather-soled footsteps on stone pavement.\n\nnon_diegetic_music: None.",
       "videos": {
-        "base50": {
-          "src": "media/case-15/base50.mp4",
-          "poster": "media/case-15/base50.jpg"
+        "baseline": {
+          "src": "media/fg03-strict-15/case-15/baseline.mp4",
+          "poster": "media/fg03-strict-15/case-15/baseline.webp"
         },
-        "turbo8": {
-          "src": "media/case-15/turbo8.mp4",
-          "poster": "media/case-15/turbo8.jpg"
+        "h200": {
+          "src": "media/fg03-strict-15/case-15/h200.mp4",
+          "poster": "media/fg03-strict-15/case-15/h200.webp"
         },
-        "pdd8": {
-          "src": "media/case-15/pdd8.mp4",
-          "poster": "media/case-15/pdd8.jpg"
-        },
-        "pika6": {
-          "src": "media/case-15/pika6.mp4",
-          "poster": "media/case-15/pika6.jpg"
-        },
-        "dense4": {
-          "src": "media/case-15/dense4.mp4",
-          "poster": "media/case-15/dense4.jpg"
-        },
-        "pdmd4": {
-          "src": "media/case-15/pdmd4.mp4",
-          "poster": "media/case-15/pdmd4.jpg"
+        "mi355x": {
+          "src": "media/fg03-strict-15/case-15/mi355x.mp4",
+          "poster": "media/fg03-strict-15/case-15/mi355x.webp",
+          "seconds": 25.115
         }
       }
     }

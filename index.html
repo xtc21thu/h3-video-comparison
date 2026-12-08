@@ -4,21 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f2f6f8">
-  <meta name="description" content="同一提示词下对比 MiniMax-H3 的六种生成方案，在线播放原声音视频。">
+  <meta name="description" content="15 个 MiniMax-H3 音视频案例，在线播放历史基准、H200 FG03 最优版本与 MI355X 优化后严格无损版。">
   <title>MiniMax-H3 音视频对照</title>
-  <link rel="stylesheet" href="./style.css">
-  <script src="./app.js" defer></script>
+  <link rel="stylesheet" href="./style.css?v=3519">
+  <script src="./app.js?v=3519" defer></script>
 </head>
 <body>
   <a class="skip" href="#comparison">跳到视频对照</a>
   <div class="page">
     <header class="masthead">
       <p class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> MiniMax-H3</p>
-      <p class="technical">1344 × 768 <span>·</span> 24 FPS <span>·</span> 15 秒</p>
+      <p class="technical">15 秒音视频</p>
     </header>
     <section class="intro" aria-labelledby="site-title">
       <h1 id="site-title">音视频对照</h1>
-      <p>同一条提示词，六种生成方案。选择案例，点击画面播放原声视频。</p>
+      <p>选择案例，点击画面播放原声视频。</p>
       <a class="feature-link" href="./fg03-case-01/">查看 Case 01 · H200 与 MI355X 对照 <span aria-hidden="true">↗</span></a>
     </section>
     <div class="layout">
@@ -37,7 +37,18 @@
             <button id="next" type="button" aria-label="下一个案例">→</button>
           </div>
         </div>
-        <div class="videos" id="videos"></div>
+        <div class="videos" id="videos" aria-label="三组视频对照"></div>
+        <div class="prompts" id="prompts" hidden>
+          <details>
+            <summary>原始案例要求</summary>
+            <div class="prompt-text" id="original-requirements" lang="en"></div>
+          </details>
+          <details>
+            <summary>此最优版本的提示词</summary>
+            <div class="prompt-text" id="best-prompt" lang="en"></div>
+          </details>
+          <p class="reference-link"><a id="reference-case" href="https://kaixuantech.eu.org/#case-01">查看历史基准和 H200 视频的来源 ↗</a></p>
+        </div>
         <noscript><p>请启用 JavaScript 来选择案例和播放视频。</p></noscript>
       </main>
     </div>

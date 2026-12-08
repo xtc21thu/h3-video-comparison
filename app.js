@@ -6,6 +6,10 @@ const caseCount = document.querySelector("#case-count");
 const sceneNumber = document.querySelector("#scene-number");
 const sceneTitle = document.querySelector("#scene-title");
 const videoGrid = document.querySelector("#videos");
+const prompts = document.querySelector("#prompts");
+const originalRequirements = document.querySelector("#original-requirements");
+const bestPrompt = document.querySelector("#best-prompt");
+const referenceCase = document.querySelector("#reference-case");
 const prev = document.querySelector("#prev");
 const next = document.querySelector("#next");
 
@@ -18,9 +22,7 @@ function videoCard(scene, method) {
   caption.className = "caption";
   const name = document.createElement("strong");
   name.textContent = method.name;
-  const steps = document.createElement("span");
-  steps.textContent = `${method.steps} 步`;
-  caption.append(name, steps);
+  caption.append(name);
   card.append(viewport, caption);
 
   const media = scene.videos[method.id];
@@ -30,6 +32,12 @@ function videoCard(scene, method) {
     pending.textContent = "视频待补入";
     viewport.append(pending);
     return card;
+  }
+  if (typeof media.seconds === "number") {
+    const timing = document.createElement("span");
+    timing.textContent = `8×MI355X · ${media.seconds.toFixed(3)} 秒`;
+    timing.title = "生成耗时，包含采样、音视频解码和 MP4 编码";
+    caption.append(timing);
   }
 
   const button = document.createElement("button");
@@ -77,7 +85,7 @@ function videoCard(scene, method) {
 }
 
 async function start() {
-  const response = await fetch("./cases.json", {cache: "no-cache"});
+  const response = await fetch("./cases.json?v=3519", {cache: "no-cache"});
   if (!response.ok) throw new Error("无法载入案例清单");
   const {cases, methods} = await response.json();
   if (!cases.length) throw new Error("暂无可播放案例");
@@ -120,6 +128,10 @@ async function start() {
       video.load();
     });
     videoGrid.replaceChildren(...methods.map((method) => videoCard(scene, method)));
+    originalRequirements.textContent = scene.original;
+    bestPrompt.textContent = scene.prompt;
+    referenceCase.hash = scene.id;
+    prompts.hidden = false;
   }
 
   prev.addEventListener("click", () => { location.hash = cases[index - 1].id; });
