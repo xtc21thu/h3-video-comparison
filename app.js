@@ -8,7 +8,9 @@ const sceneTitle = document.querySelector("#scene-title");
 const videoGrid = document.querySelector("#videos");
 const prompts = document.querySelector("#prompts");
 const originalRequirements = document.querySelector("#original-requirements");
-const bestPrompt = document.querySelector("#best-prompt");
+const previousBestPrompt = document.querySelector("#best-prompt");
+const currentContextIRPrompt = document.querySelector("#current-context-ir-prompt");
+const currentContextIRSource = document.querySelector("#current-context-ir-source");
 const referenceCase = document.querySelector("#reference-case");
 const prev = document.querySelector("#prev");
 const next = document.querySelector("#next");
@@ -79,7 +81,7 @@ function videoCard(scene, method) {
 }
 
 async function start() {
-  const response = await fetch("./cases.json?v=fg03-15", {cache: "no-cache"});
+  const response = await fetch("./cases.json?v=mi355x-current", {cache: "no-cache"});
   if (!response.ok) throw new Error("无法载入案例清单");
   const {cases, methods} = await response.json();
   if (!cases.length) throw new Error("暂无可播放案例");
@@ -123,7 +125,13 @@ async function start() {
     });
     videoGrid.replaceChildren(...methods.map((method) => videoCard(scene, method)));
     originalRequirements.textContent = scene.original;
-    bestPrompt.textContent = scene.prompt;
+    previousBestPrompt.textContent = scene.prompt;
+    const currentContextIR = scene.currentContextIR;
+    currentContextIRPrompt.textContent = currentContextIR.prompt;
+    currentContextIRSource.hidden = currentContextIR.source !== "deterministic_fallback_v6";
+    currentContextIRSource.textContent = currentContextIR.guardPassed
+      ? "本案例使用 Context-IR 的规则回退提示词。"
+      : "本案例使用 Context-IR 的规则回退提示词，校验仍有未通过项。";
     referenceCase.hash = scene.id;
     prompts.hidden = false;
   }

@@ -11,6 +11,10 @@
     {
       "id": "mi355x",
       "name": "MI355X · 优化后严格无损"
+    },
+    {
+      "id": "mi355x_current",
+      "name": "MI355X · 当前最优版本"
     }
   ],
   "cases": [
@@ -31,7 +35,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-01/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-01/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-01/mi355x.mp4",
+          "poster": "media/mi355x-current/case-01/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A 15-second ultra-photorealistic live-action war sequence set in a 1947 American rural town, featuring soldiers and civilians in a tense, documentary-style environment with authentic 1940s film texture.\n\nentities:\n- Soldiers: American soldiers in late-1940s military uniforms, helmets, and boots, moving with realistic fatigue and caution. (immutable: 1940s military uniform, helmet, boot, realistic skin texture)\n- Civilians: American civilians in authentic 1940s clothing, showing natural faces, sweat, and dirt. (immutable: 1940s American clothing, natural face, sweat, dirt)\n- Environment: A rural American town in 1947 with wooden houses, brick buildings, vintage cars, dirt roads, and overcast light. (immutable: 1947 American town, wooden houses, brick buildings, vintage 1940s cars, overcast light)\n\nshot_timeline:\n[Shot 1] (0-3s) Wide handheld shot of a quiet rural street filled with smoke and confusion.; Soldiers move quickly between wooden buildings; civilians rush toward safer areas; vintage vehicles parked along the road. Diegetic sound: Distant rumble, wind, footsteps on dirt. [Shot 2] (3-6s) Shoulder height camera moving through the street, following soldiers.; Soldiers react to distant gunfire, taking cover behind a vintage vehicle and brick wall; movements are cautious and realistic. Diegetic sound: Distant gunfire, heavy breathing. [Shot 3] (6-10s) Fast handheld tracking shot of soldiers moving between cover.; Distant gunfire impacts the environment; wood, dust, and debris fall naturally; weapon recoil and body weight are physically accurate. Diegetic sound: Gunfire impacts, debris falling, weapon recoil. [Shot 4] (10-13s) Close-up on a soldier helping an injured civilian move behind cover.; Soldier assists injured civilian; breathing, facial expressions, and body language feel natural and unscripted. Diegetic sound: Heavy breathing, fabric rustling. [Shot 5] (13-15s) Wide shot of the American town as smoke moves through the street.; Soldiers remain behind cover; vintage vehicles and damaged buildings fill the background; scene ends with a tense 1940s documentary feeling. Diegetic sound: Fading gunfire, wind, smoke drifting.\n\nauthoritative_source_requirements:\nCreate a 15-second ultra-photorealistic live-action war sequence set in the United States in 1947, designed to look like authentic historical footage captured on a 1940s film camera. The entire scene must feel grounded, documentary-like, raw, and physically realistic.\nEnvironment: A rural American town in 1947 with wooden houses, old brick buildings, telepho\n\noverall_soundscape:\nTense, raw, and realistic wartime atmosphere with distant gunfire, wind, and natural foley. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -51,7 +64,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-02/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-02/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-02/mi355x.mp4",
+          "poster": "media/mi355x-current/case-02/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). 15-second cinematic historical fiction set in a medieval Central Asian forest. A young nomadic huntress in a fur-trimmed leather coat and embroidered belt rides the same black horse throughout. 0–2s: an aerial view desce\n\nentities:\n- untitled: primary visual subject and environment defined by source request (immutable: consistent identity and lighting)\n\nshot_timeline:\n[Shot 1] (0-15s) grounded cinematic framing; faithfully execute the source scene and physical motion without hallucinated elements Diegetic sound: clean diegetic foley aligned with on-screen motion.\n\nauthoritative_source_requirements:\n15-second cinematic historical fiction set in a medieval Central Asian forest. A young nomadic huntress in a fur-trimmed leather coat and embroidered belt rides the same black horse throughout. 0–2s: an aerial view descends through mist and shafts of sunlight to meet her riding between the pines. 2–4s: track alongside the horse, then cut to her alert express\n\noverall_soundscape:\nClean grounded diegetic soundscape matching visual physics.\n\nnon_diegetic_music:\nSubtle atmospheric score aligned with scene mood.",
+        "source": "deterministic_fallback_v6",
+        "guardPassed": true
       }
     },
     {
@@ -71,7 +93,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-03/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-03/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-03/mi355x.mp4",
+          "poster": "media/mi355x-current/case-03/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A 15-second first-person action game sequence in a smoky industrial arena. The player starts with a circular scope, lowers it to bob with footsteps, scans left and right, and raises the scope again. A generic HUD remains stationary.\n\nentities:\n- Player HUD: Generic original HUD with compass above, small radar at lower left, and ammo display at lower right. Stationary. (immutable: stationary, generic_original, compass_above, radar_lower_left, ammo_lower_right)\n- Industrial Arena: Smoky industrial environment with concrete barricades, cargo containers, and wrecked vehicles. (immutable: smoky, concrete_barricades, cargo_containers, wrecked_vehicles)\n\nshot_timeline:\n[Shot 1] (0-15s) Continuous in-engine first-person viewpoint. Starts looking through circular scope, lowers scope, bobs with footsteps, scans left/right, raises scope.; Player looks through scope, burst of stylized effects illuminates fog. Camera lowers scope, bobs with footsteps, briefly looks left and right, raises scope for final beat. Diegetic sound: Directional sound, sparks, cool smoke ambience, footsteps..\n\nauthoritative_source_requirements:\nA 15-second capture from a fictional first-person action video game, with a continuous in-engine player viewpoint. A smoky industrial arena opens onto concrete barricades, cargo containers and wrecked vehicles. Start looking through a circular scope as a burst of stylized game effects illuminates the fog. The camera lowers the scope, bobs with footsteps alon\n\noverall_soundscape:\nAmbient industrial fog with cool smoke, directional sound effects, sparks, and footsteps. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -91,7 +122,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-04/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-04/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-04/mi355x.mp4",
+          "poster": "media/mi355x-current/case-04/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A luxury studio product film featuring a thin strip of light gliding across a black headphone cushion and brushed metal hinge. The camera pulls back as the headphones rotate over a glossy black pedestal. In the final beat, the ear cushions and driver assemblies briefly separate in a precise exploded view and snap into alignment. Restrained rim light, stable geometry, no captions.\n\nentities:\n- Headphones: Premium over-ear headphones with black ear cushions and brushed metal hinge. (immutable: black ear cushions, brushed metal hinge, glossy black pedestal)\n- Light Strip: A thin strip of restrained rim light gliding across the surface. (immutable: thin strip, restrained rim light)\n\nshot_timeline:\n[Shot 1] (0-15s) Stable, slow pull-back from close-up to medium shot, maintaining stable geometry.; Thin strip of light glides across black headphone cushion and brushed metal hinge. Headphones rotate over glossy black pedestal. Ear cushions and driver assemblies separate in precise exploded view, then snap into alignment. Diegetic sound: Subtle mechanical click of separation and alignment, soft ambient studio hum..\n\nauthoritative_source_requirements:\nLuxury studio product film. A thin strip of light glides across a black headphone cushion and brushed metal hinge. The camera pulls back as the headphones rotate over a glossy black pedestal. In the final beat, the ear cushions and driver assemblies briefly separate in a precise exploded view and snap into alignment. Restrained rim light, stable geometry, no\n\noverall_soundscape:\nQuiet, luxurious studio atmosphere with precise mechanical foley and soft ambient hum. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -111,7 +151,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-05/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-05/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-05/mi355x.mp4",
+          "poster": "media/mi355x-current/case-05/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A tired walker on a shimmering hot street opens a chilled orange juice bottle and takes a sip. As it touches their lips, the faded pavement gives way to lush greenery and sparkling droplets. Finish on a crisp macro shot of condensation on the bottle, citrus slices tumbling past, warm-to-cool color transition.\n\nentities:\n- Tired Walker: A weary individual walking on a hot street, holding a chilled orange juice bottle. (immutable: tired expression, holding orange juice bottle)\n- Chilled Orange Juice Bottle: A transparent bottle of chilled orange juice with visible condensation. (immutable: transparent glass, orange liquid, condensation)\n\nshot_timeline:\n[Shot 1] (0-15s) Medium shot transitioning to macro, smooth dolly forward; Walker opens bottle, sips juice, pavement transforms to greenery, final macro of condensation and citrus slices Diegetic sound: Bottle opening, liquid sipping, ambient street hum, water droplets.\n\nauthoritative_source_requirements:\nA tired walker on a shimmering hot street opens a chilled orange juice bottle and takes a sip. As it touches their lips, the faded pavement gives way to lush greenery and sparkling droplets. Finish on a crisp macro shot of condensation on the bottle, citrus slices tumbling past, warm-to-cool color transition.\n\noverall_soundscape:\nQuiet ambient street sounds with foley of bottle opening and sipping, transitioning to soft water droplets. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -131,7 +180,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-06/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-06/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-06/mi355x.mp4",
+          "poster": "media/mi355x-current/case-06/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A golden retriever follows its owner through three quick, warm morning moments: waiting in a bright kitchen, bounding after a tennis ball in a sunny park, and settling for a gentle ear scratch on a sofa.\n\nentities:\n- Golden Retriever: A golden retriever with consistent markings, natural fur motion, and a friendly demeanor. (immutable: Golden retriever breed, Consistent fur markings, Natural fur motion)\n- Owner: A human companion interacting gently with the dog. (immutable: Human companion)\n\nshot_timeline:\n[Shot 1] (0-5s) Medium shot, static, warm indoor lighting; Golden retriever waits patiently in a bright kitchen, looking up at its owner. Diegetic sound: Soft room tone, subtle fur rustling. [Shot 2] (5-10s) Medium shot, static, bright outdoor lighting; Golden retriever bounds after a tennis ball in a sunny park, tail wagging. Diegetic sound: Soft park ambience, ball rolling, light fur movement. [Shot 3] (10-15s) Medium shot, static, warm indoor lighting; Golden retriever settles beside its owner on a sofa for a gentle ear scratch. Diegetic sound: Soft room tone, gentle scratching sound.\n\nauthoritative_source_requirements:\nA golden retriever follows its owner through three quick, warm morning moments. It waits in a bright kitchen, bounds after a tennis ball in a sunny park, then settles beside its owner for a gentle ear scratch on the sofa. Keep the dog's markings consistent. Natural fur motion and soft room and park sounds.\n\noverall_soundscape:\nSoft room and park sounds, natural fur motion, gentle interactions. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -151,7 +209,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-07/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-07/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-07/mi355x.mp4",
+          "poster": "media/mi355x-current/case-07/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A cinematic beauty campaign featuring an amber perfume bottle on a reflective black table with golden haze. The scene cuts to a dark-haired woman in burnt-orange satin spraying perfume, lingering on the mist, before returning to the bottle with a slow camera push.\n\nentities:\n- Amber Perfume Bottle: A clear amber glass perfume bottle with a sleek design, sitting on a reflective black surface. (immutable: amber glass, reflective black table)\n- Dark-Haired Woman: A woman with dark hair wearing a burnt-orange satin dress, spraying perfume at her neck. (immutable: dark hair, burnt-orange satin)\n\nshot_timeline:\n[Shot 1] (0-5s) Static medium shot of the amber perfume bottle on a reflective black table, golden haze drifting behind it.; Golden haze drifts slowly behind the bottle; no motion on the bottle itself. Diegetic sound: Soft ambient hum, subtle air movement. [Shot 2] (5-10s) Medium close-up of the dark-haired woman in burnt-orange satin spraying perfume at her neck.; Woman sprays perfume; mist drifts upward and lingers in the air. Diegetic sound: Sharp hiss of perfume spray, soft ambient hum. [Shot 3] (10-15s) Slow push-in on the amber perfume bottle with amber rim light.; Camera slowly pushes toward the bottle; golden haze continues to drift. Diegetic sound: Soft ambient hum, subtle air movement.\n\nauthoritative_source_requirements:\nAn amber perfume bottle sits on a reflective black table as golden haze drifts behind it. Cut to a dark-haired woman in burnt-orange satin spraying perfume at her neck; linger on the mist. Return to the same bottle with an amber rim light and slow camera push. Elegant beauty campaign, restrained motion, no text.\n\noverall_soundscape:\nElegant, quiet ambient atmosphere with subtle air movement and soft foley. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -171,7 +238,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-08/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-08/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-08/mi355x.mp4",
+          "poster": "media/mi355x-current/case-08/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A continuous tracking shot follows a water droplet transforming into a silk ribbon that wraps around a model's couture dress in a paper gallery, ending with an overhead view.\n\nentities:\n- Model: A model wearing a couture dress with a wet blue and coral watercolor pattern. (immutable: couture dress, wet blue and coral watercolor pattern)\n- Water Droplet/Pigment: A water droplet that rises as a silk ribbon of pigment. (immutable: silk ribbon, wet blue and coral watercolor)\n\nshot_timeline:\n[Shot 1] (0-15s) Continuous tracking shot starting low, following the droplet, moving to an overhead view.; The water droplet rises as a silk ribbon, wrapping into the hem of the model's dress. The model walks through a paper gallery. Paper folds subtly to the beat. The camera ends in an overhead view of the dress and paint on textured paper. Diegetic sound: Soft water droplet sound, subtle paper rustling to the beat, gentle fabric movement..\n\nauthoritative_source_requirements:\nOne uninterrupted camera move follows a water droplet into wet blue and coral watercolor. The pigment rises as a silk ribbon and wraps into the hem of a couture dress worn by a model walking through a paper gallery. Paper folds subtly to the beat. End in an overhead view of the dress and paint on textured paper.\n\noverall_soundscape:\nQuiet ambient atmosphere with subtle paper rustling and gentle fabric movement, no dialogue. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -191,7 +267,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-09/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-09/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-09/mi355x.mp4",
+          "poster": "media/mi355x-current/case-09/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A bright 3D educational animation where letters A, B, C, and D transform into an apple, ball, cat, and dog respectively on a pastel stage.\n\nentities:\n- Alphabet Objects: Four 3D objects representing letters A, B, C, D transforming into apple, ball, cat, dog. (immutable: 3D render style, pastel color palette, legible capital letters)\n\nshot_timeline:\n[Shot 1] (0-3.8s) Medium shot, static, eye-level; Letter A morphs into a red apple with a green leaf. Spoken verbatim with exact lip sync: \"DLG_01\". Diegetic sound: Soft morphing sound, gentle thud. [Shot 2] (3.8-7.5s) Medium shot, static, eye-level; Letter B rolls into a blue ball and bounces slightly. Spoken verbatim with exact lip sync: \"DLG_02\". Diegetic sound: Rolling sound, soft bounce. [Shot 3] (7.5-11.2s) Medium shot, static, eye-level; Letter C curls into a gray cat and sits down. Spoken verbatim with exact lip sync: \"DLG_03\". Diegetic sound: Curling sound, soft settle. [Shot 4] (11.2-15s) Medium shot, static, eye-level; Letter D unfolds into a brown dog and wags tail. Spoken verbatim with exact lip sync: \"DLG_04\". Diegetic sound: Unfolding sound, tail wag.\n\nauthoritative_source_requirements:\nBright educational 3D animation on a clean pastel stage. Four clear beats: letter A turns into an apple, B rolls into a ball, C curls into a cat, D unfolds into a dog. A warm voice says each letter and word as its matching object takes shape. Keep each capital letter legible, with one object on screen at a time.\n\noverall_soundscape:\nBright, cheerful 3D animation with clear voiceover and soft foley effects. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -211,7 +296,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-10/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-10/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-10/mi355x.mp4",
+          "poster": "media/mi355x-current/case-10/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). Three phrases appear sequentially: START SMALL in darkness, KEEP GOING in sunrise, FINISH STRONG in editorial grid.\n\nentities:\n- Text Sequence: Three distinct typographic phrases appearing in order with changing backgrounds. (immutable: START SMALL, KEEP GOING, FINISH STRONG)\n\nshot_timeline:\n[Shot 1] (0-5s) Static medium shot, low angle; Text 'START SMALL' fades gently into darkness. Diegetic sound: Soft ambient hum, subtle fade-in. [Shot 2] (5-10s) Static medium shot, low angle; Text 'KEEP GOING' rises into warm sunrise gradient. Diegetic sound: Warm ambient shift, gentle rise. [Shot 3] (10-15s) Static medium shot, low angle; Text 'FINISH STRONG' lands firmly in editorial grid, holds steady. Diegetic sound: Percussive accent, steady hold.\n\nauthoritative_source_requirements:\nAnimated typography with three short phrases in order: START SMALL, KEEP GOING, FINISH STRONG. The first appears gently in darkness, the second rises into a warm sunrise gradient, and the last lands firmly inside a clean editorial grid. A percussive accent accompanies the final stop. Hold the last phrase steady and readable.\n\noverall_soundscape:\nQuiet ambient progression with subtle foley and a final percussive hit. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -231,7 +325,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-11/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-11/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-11/mi355x.mp4",
+          "poster": "media/mi355x-current/case-11/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A single street dancer performs a hyperpop routine in a violet and cyan studio grid with ghostly delayed silhouettes and rhythmic spatial distortions.\n\nentities:\n- Street Dancer: A single street dancer performing sharp, timed moves with clear foot placement. (immutable: single individual, clear foot placement, sharply timed moves)\n\nshot_timeline:\n[Shot 1] (0-15s) continuous_one_take; Dancer performs hyperpop routine with ghostly delayed silhouettes and spatial distortions. Diegetic sound: Kick drums folding floor tiles, snares splitting grid, bass hit stretching room..\n\nauthoritative_source_requirements:\nA single street dancer performs a short hyperpop routine in a violet and cyan studio grid. Kick drums fold floor tiles, snares split the grid and a bass hit stretches the room. Ghost images are delayed silhouettes of the same dancer. Clear foot placement and sharply timed moves, no cuts.\n\noverall_soundscape:\nHyperpop electronic rhythm with heavy kick drums, sharp snares, and deep bass hits causing spatial distortions. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -251,7 +354,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-12/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-12/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-12/mi355x.mp4",
+          "poster": "media/mi355x-current/case-12/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A handheld phone camera creeps toward a kitchen table at night, discovering a tiny softly glowing creature beside a mug. The focus hunts briefly as the creature raises its head and makes a quiet chirp. Natural dim exposure, slight hand shake, fabric rustle, water drips, and room tone. The creature remains calm and curious.\n\nentities:\n- Glowing Creature: A tiny, softly glowing creature with a calm and curious demeanor. (immutable: softly glowing, calm, curious)\n- Kitchen Table: A kitchen table with a mug and dim night lighting. (immutable: kitchen table, mug, night lighting)\n\nshot_timeline:\n[Shot 1] (0-15s) Handheld phone camera creeping toward the table, slight hand shake, natural dim exposure.; Camera creeps toward the table, focus hunts briefly, creature raises its head and makes a quiet chirp. Diegetic sound: Fabric rustle, water drips, room tone, quiet chirp..\n\nauthoritative_source_requirements:\nA handheld phone camera creeps toward a kitchen table at night and discovers a tiny softly glowing creature beside a mug. The focus hunts briefly as it raises its head and makes a quiet chirp. Natural dim exposure, slight hand shake, fabric rustle, water drips and room tone. Keep the creature calm and curious.\n\noverall_soundscape:\nNatural dim exposure with slight hand shake, fabric rustle, water drips, and room tone. A quiet chirp from the creature. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -271,7 +383,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-13/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-13/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-13/mi355x.mp4",
+          "poster": "media/mi355x-current/case-13/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A continuous push-in in a realistic laundry room reveals an ocean wave tumbling inside a circular washer window. A deep rumble swells as the door opens, then stops instantly as a wet shirt drops. The ocean remains inside the drum with dry comic timing.\n\nentities:\n- Washer Drum: Circular washing machine drum containing a tumbling ocean wave. (immutable: circular_window, tumbling_ocean_wave, realistic_laundry_room)\n- Wet Shirt: Ordinary wet shirt dropping onto the floor. (immutable: wet_texture, ordinary_clothing)\n\nshot_timeline:\n[Shot 1] (0-15s) Continuous push-in from outside the washer to the interior view.; Camera pushes in to reveal the ocean wave tumbling in the washer window. A deep rumble swells as the door opens. The sound stops instantly and a wet shirt drops onto the floor. The ocean stays inside the drum. Diegetic sound: Deep rumble, instant silence, wet fabric thud.\n\nauthoritative_source_requirements:\nIn a realistic laundry room, one continuous push-in reveals an ocean wave tumbling inside the circular washer window. A deep rumble swells as someone opens the door. The sound stops instantly and an ordinary wet shirt drops onto the floor. The ocean stays inside the drum. Dry comic timing, no cut.\n\noverall_soundscape:\nRealistic laundry room ambience with a deep rumble that stops instantly, followed by the sound of a wet shirt dropping. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -291,7 +412,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-14/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-14/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-14/mi355x.mp4",
+          "poster": "media/mi355x-current/case-14/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A close-up stage view of a guitarist singing. The left hand changes chords on the neck while the right hand strums regularly; the mouth moves naturally in time with a short original vocal phrase. Warm spotlights cut through haze, a drum kit sits behind, and the blurred audience claps on the beat.\n\nentities:\n- Guitarist: A musician performing on stage, playing an electric guitar and singing. (immutable: holding electric guitar, singing with mouth moving, left hand on fretboard, right hand strumming)\n- Drum Kit: A drum set positioned in the background behind the guitarist. (immutable: visible in background, static position)\n- Audience: A blurred crowd of people in the background. (immutable: blurred, clapping on beat)\n\nshot_timeline:\n[Shot 1] (0-15s) Medium close-up, static, shallow depth of field; Guitarist sings and plays; left hand changes chords, right hand strums; mouth moves naturally; warm spotlights cut through haze; blurred audience claps in background. Spoken verbatim with exact lip sync: \"DLG_01\". Diegetic sound: Guitar strumming, vocal singing, audience clapping.\n\nauthoritative_source_requirements:\nClose stage view of a guitarist singing on a small live-house stage. The left hand changes chords on the neck while the right hand strums regularly; the mouth keeps moving naturally in time with a short original vocal phrase. Warm spotlights cut through haze, a drum kit sits behind, the audience is blurred and claps on the beat.\n\noverall_soundscape:\nLive house atmosphere with guitar strumming, vocal singing, and rhythmic audience clapping. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     },
     {
@@ -311,7 +441,16 @@
         "mi355x": {
           "src": "media/fg03-strict-15/case-15/mi355x.mp4",
           "poster": "media/fg03-strict-15/case-15/mi355x.webp"
+        },
+        "mi355x_current": {
+          "src": "media/mi355x-current/case-15/mi355x.mp4",
+          "poster": "media/mi355x-current/case-15/mi355x.webp"
         }
+      },
+      "currentContextIR": {
+        "prompt": "integrated_multimodal_description:\n[text-to-audio-video] 15-second 1344x768 24fps sequence (default). A street photographer raises a compact camera to photograph an older person and a small dog outside a sunlit café, then shows the screen to the viewer and walks away.\n\nentities:\n- Street Photographer: A person holding a compact camera, performing natural handheld movements. (immutable: holding compact camera, natural handheld posture)\n- Older Person: An older individual standing outside a café. (immutable: older adult, standing position)\n- Small Dog: A small dog standing near the older person. (immutable: small dog, standing near person)\n\nshot_timeline:\n[Shot 1] (0-15s) Handheld medium shot, natural movement, slight shake; Photographer raises camera, takes picture, turns screen to viewer, smiles, and walks away Diegetic sound: Shutter click, ambient street noise, footstep sounds.\n\nauthoritative_source_requirements:\nA street photographer spots an older person and a small dog outside a sunlit café. In one natural handheld shot they raise a compact camera, take a picture, turn its screen toward the viewer to show the same person and dog, then smile and continue walking. Include a shutter click and café street ambience.\n\noverall_soundscape:\nQuiet café street ambience with soft footstep sounds and a distinct shutter click. Strict solo/quiet acoustic floor: no background chatter, crowd voices, or extraneous speech.\n\nnon_diegetic_music:\nNone. Strictly no non-diegetic music or background score.",
+        "source": "sglang_qwen35_4b_v6b",
+        "guardPassed": true
       }
     }
   ]

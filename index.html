@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f2f6f8">
-  <meta name="description" content="15 个 MiniMax-H3 音视频案例，在线播放历史基准、H200 FG03 最优版本与 MI355X 优化后严格无损版。">
+  <meta name="description" content="15 个 MiniMax-H3 音视频案例，在线播放历史基准、H200 FG03 最优版本、MI355X 严格无损版与 MI355X 当前最优版本。">
   <title>MiniMax-H3 音视频对照</title>
-  <link rel="stylesheet" href="./style.css?v=fg03-15">
-  <script src="./app.js?v=fg03-15" defer></script>
+  <link rel="stylesheet" href="./style.css?v=mi355x-current">
+  <script src="./app.js?v=mi355x-current" defer></script>
 </head>
 <body>
   <a class="skip" href="#comparison">跳到视频对照</a>
@@ -37,15 +37,20 @@
             <button id="next" type="button" aria-label="下一个案例">→</button>
           </div>
         </div>
-        <div class="videos" id="videos" aria-label="三组视频对照"></div>
+        <div class="videos" id="videos" aria-label="四组视频对照"></div>
         <div class="prompts" id="prompts" hidden>
           <details>
             <summary>原始案例要求</summary>
             <div class="prompt-text" id="original-requirements" lang="en"></div>
           </details>
           <details>
-            <summary>此最优版本的提示词</summary>
+            <summary>原最优版本的提示词</summary>
             <div class="prompt-text" id="best-prompt" lang="en"></div>
+          </details>
+          <details>
+            <summary>当前最优版本context-ir处理后的提示词</summary>
+            <p class="prompt-note" id="current-context-ir-source" hidden></p>
+            <div class="prompt-text" id="current-context-ir-prompt"></div>
           </details>
           <p class="reference-link"><a id="reference-case" href="https://kaixuantech.eu.org/#case-01">查看历史基准和 H200 视频的来源 ↗</a></p>
         </div>
